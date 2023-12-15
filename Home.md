@@ -6,10 +6,13 @@ Go was created as an attempt to provide a single language that combined efficien
 
 [GoLang]() was conceived in September 2007 by Robert Greisemer, Rob Pike, Ken Thompson all @ Google. The language was announced and became public 2009, November. _The goals of the language was to become effective and efficient in compilation and execution and effective in writing reliable robusts programs_
 
-Go is especially suitable to build 
+
+### Golang usecases:
+-----
 
 ![](https://imgs.search.brave.com/ggcU3-UFtqaSbS3-131L59YP0eX-YZEc9oX_uh2Pbx0/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9kM2w5/YThtdm9hNmNsOC5j/bG91ZGZyb250Lm5l/dC93cC1jb250ZW50/L3VwbG9hZHMvc2l0/ZXMvMy8yMDIyLzA4/LzI1MjA0MDQ3L2lt/YWdlXzUtc2NhbGVk/LmpwZw)
 
+Go is especially suitable to build 
 1. Networked servers
 2. Tools & systems for programmers
 3. Machine learning applications
@@ -19,4 +22,5 @@ Its actually become a replacement for untyped dynamic scripting languages - beca
 
 1. Go runs / compiles much faster
 2. Suffers far few crashes due to unexpected type errors 
+   
 ![since its traditional to compare Go and Python](https://rickscloud.com/wp-content/uploads/2022/05/Go-Vs.-Python-2.jpg)
