@@ -16,4 +16,4 @@ Its actually become a replacement for untyped dynamic scripting languages - beca
 
 1. Go runs / compiles much faster
 2. Suffers far few crashes due to unexpected type errors 
-
+![](https://www.developernation.net/_gatsby/image/67e34d124ed73ce531e2cb2a3bca93aa/7a2c9f0c8642619c2d4c35c7eba5f3bf/SoN_18_infographic_1600x.jpg?u=https%3A%2F%2Fde-blog.s3.eu-west-1.amazonaws.com%2Fuploads%2F2020%2F04%2FSoN_18_infographic_1600x.jpg&a=w%3D1600%26h%3D5567%26fm%3Djpg%26q%3D90&cd=2020-04-24T10%3A34%3A46)
