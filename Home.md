@@ -12,11 +12,11 @@ Go was created as an attempt to provide a single language that combined __effici
 
 The programming world is seemingly divided into 2 school of thoughts
 
-1. Attacking the problem from the top
-2. Attacking the problem from the bottom
+1. Attacking the problem from the __top__
+2. Attacking the problem from the __bottom__
 
 This is one way of classifying the languages. 
-Languages that attack the problem from the top, deal with the problem at hand at its most complex manifest, hence need more complex language constructs, standard libraries & syntactic sugar around basic construct. - Hence bulkier, but more popular since they insulate the programmers from the dreaded lower level concepts.
+Languages that attack the problem from the top, deal with the problem at hand at its most complex manifestation, hence need more support from standard libraries & syntactic sugar around basic construct. - More often than not the libraries pack a lot more code than is required. But since the code is easier to grasp and maintain its much more popular. If you are tackling the problem at highest level the tools ought to be evolved and simpler to use.
 
 While languages that attack the problem from the bottom need the programmer to have a sound understanding of lower level constructs but have to write much less code to achieve the same result. Such languages are also minimalist, offer simple syntax and less prone to the problems of dependencies. More experienced programmers tend to subscribe to this school of thought.
 
