@@ -10,6 +10,16 @@ Go was created as an attempt to provide a single language that combined __effici
 ### Golang usecases:
 -----
 
+The programming world is seemingly divided into 2 school of thoughts
+
+1. Attacking the problem from the top
+2. Attacking the problem from the bottom
+
+This is one way of classifying the languages. 
+Languages that attack the problem from the top, deal with the problem at hand at its most complex manifest, hence need more complex language constructs, standard libraries & syntactic sugar around basic construct. - Hence bulkier, but more popular since they insulate the programmers from the dreaded lower level concepts.
+
+While languages that attack the problem from the bottom need the programmer to have a sound understanding of lower level constructs but have to write much less code to achieve the same result. Such languages are also minimalist, offer simple syntax and less prone to the problems of dependencies. 
+
 ![](https://imgs.search.brave.com/ggcU3-UFtqaSbS3-131L59YP0eX-YZEc9oX_uh2Pbx0/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9kM2w5/YThtdm9hNmNsOC5j/bG91ZGZyb250Lm5l/dC93cC1jb250ZW50/L3VwbG9hZHMvc2l0/ZXMvMy8yMDIyLzA4/LzI1MjA0MDQ3L2lt/YWdlXzUtc2NhbGVk/LmpwZw)
 
 Go is especially suitable to build 
@@ -24,3 +34,5 @@ Its actually become a replacement for untyped dynamic scripting languages - beca
 2. Suffers far few crashes due to unexpected type errors 
    
 ![since its traditional to compare Go and Python](https://rickscloud.com/wp-content/uploads/2022/05/Go-Vs.-Python-2.jpg)
+
+![Benefits of using Go](https://rickscloud.com/wp-content/uploads/2022/05/Go-Vs.-Python-3.jpg)
