@@ -18,7 +18,12 @@ The programming world is seemingly divided into 2 school of thoughts
 This is one way of classifying the languages. 
 Languages that attack the problem from the top, deal with the problem at hand at its most complex manifest, hence need more complex language constructs, standard libraries & syntactic sugar around basic construct. - Hence bulkier, but more popular since they insulate the programmers from the dreaded lower level concepts.
 
-While languages that attack the problem from the bottom need the programmer to have a sound understanding of lower level constructs but have to write much less code to achieve the same result. Such languages are also minimalist, offer simple syntax and less prone to the problems of dependencies. 
+While languages that attack the problem from the bottom need the programmer to have a sound understanding of lower level constructs but have to write much less code to achieve the same result. Such languages are also minimalist, offer simple syntax and less prone to the problems of dependencies. More experienced programmers tend to subscribe to this school of thought.
+
+__Example__ : Lets say you had to make a chat server, Languages like C# would offer std libraries that can let you be agnostic to the lower level drudgeries (socket programmig, threads/thread pools), but do get a lot of code that is just frills and fancies (if you had to build a simple chat server
+) from the libraries they are using. 
+Go offers you more control letting you handle sockets and thread pools using language constructs instead of pre-written code. This makes Go code leaner but only if you know how to use those constructs!
+
 
 ![](https://imgs.search.brave.com/ggcU3-UFtqaSbS3-131L59YP0eX-YZEc9oX_uh2Pbx0/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9kM2w5/YThtdm9hNmNsOC5j/bG91ZGZyb250Lm5l/dC93cC1jb250ZW50/L3VwbG9hZHMvc2l0/ZXMvMy8yMDIyLzA4/LzI1MjA0MDQ3L2lt/YWdlXzUtc2NhbGVk/LmpwZw)
 
