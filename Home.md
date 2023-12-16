@@ -59,10 +59,12 @@ If at all I had list the features of Go here are they
 5. A system call interface
 6. Immutable strings in which the text is generally encoded in UTF-8
 
+![variable declared but not used](https://imgs.search.brave.com/WYs1MAHx7D1nL1lZbDdLWmWe3oQH7fxUczB90F4YiVk/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/YXZtOXZmdWppcXIz/MS5wbmc_d2lkdGg9/NjQwJmNyb3A9c21h/cnQmYXV0bz13ZWJw/JnM9NzUxYmE3OTlm/OTViMDMzODQ5ZTEx/MmYyODgzMzQzY2M1/MjVmMmMxZA)
+
 You can see it has comparitvely less features, and is unlikely to add anymore.
 
-If i had to list the features that aren't offered :
-------
+If I had to list the features that aren't offered :
+
 
 1. Implicit numeric conversions
 2. constructors / destructors
@@ -75,3 +77,7 @@ If i had to list the features that aren't offered :
 9. Function annotations
 10. Thread local storage 
     
+### Introduction to the lecturer
+------
+
+![Middleagedprogrammer](https://imgs.search.brave.com/DmXkqKNZnLD5-ZJf27DxqGUd3xDZpzEvGP0jOcXWaC4/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/bWlkZGxlYWdlc29m/dHdhcmVkZXZlbG9w/bWVudGJlbGlrZS12/MC1udzNnb3ZhNXZp/dmIxLmpwZz93aWR0/aD02NDAmY3JvcD1z/bWFydCZhdXRvPXdl/YnAmcz0yNWU3YjNj/NWZkNTdjMjI2NDI2/ZDU5ZGJkN2UzZWFj/Njg2YjA0ZTE0)
