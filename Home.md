@@ -51,7 +51,6 @@ Simplicity requires more work at the onset of the project and more discipline as
 
 Go project includes the __language itself , tools, standard libraries, and the radical idea of simplicity.__
 If at all I had list the features of Go here are they 
--------
 
 1. Garbage collection 
 2. Package system
