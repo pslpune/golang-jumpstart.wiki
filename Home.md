@@ -41,3 +41,38 @@ Its actually become a replacement for untyped dynamic scripting languages - beca
 ![since its traditional to compare Go and Python](https://rickscloud.com/wp-content/uploads/2022/05/Go-Vs.-Python-2.jpg)
 
 ![Benefits of using Go](https://rickscloud.com/wp-content/uploads/2022/05/Go-Vs.-Python-3.jpg)
+
+### Golang ethos:
+-----
+
+Go was actually borne out of frustration of several software systems @ Google that were suffering an `explosion of complexity.` - ofcourse this problem is in no way unique to Google, but as Rob Pike put it - `Complexity is multiplicative` fixing a problem by making one part of the system much more complex, slowly but surely adds complexity to other parts of the system. With a constant pressure to add features, edit code & ship code its easy to neglect simplicity.
+
+Simplicity requires more work at the onset of the project and more discipline as we move ahead in the course of the project. With sufficient effort its possible to have a `good change` accomodate without comprimising `conceptual integrity` of the design.
+
+Go project includes the __language itself , tools, standard libraries, and the radical idea of simplicity.__
+If at all I had list the features of Go here are they 
+-------
+
+1. Garbage collection 
+2. Package system
+3. First class functions [Stackoverflow](https://stackoverflow.com/questions/5178068/what-is-a-first-class-citizen-function)
+4. Lexical scope [See here on stackoverflow](https://stackoverflow.com/questions/1047454/what-is-lexical-scope)
+5. A system call interface
+6. Immutable strings in which the text is generally encoded in UTF-8
+
+You can see it has comparitvely less features, and is unlikely to add anymore.
+
+If i had to list the features that aren't offered :
+------
+
+1. Implicit numeric conversions
+2. constructors / destructors
+3. Operator overloading 
+4. Default parameter values
+5. Inheritance 
+6. Generics
+7. Exceptions
+8. Macros
+9. Function annotations
+10. Thread local storage 
+    
