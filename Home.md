@@ -21,8 +21,6 @@ Its actually become a replacement for untyped dynamic scripting languages - beca
 1. Go runs / compiles much faster
 2. Suffers far few crashes due to unexpected type errors 
    
-![since its traditional to compare Go and Python](https://rickscloud.com/wp-content/uploads/2022/05/Go-Vs.-Python-2.jpg)
-
 ![Benefits of using Go](https://rickscloud.com/wp-content/uploads/2022/05/Go-Vs.-Python-3.jpg)
 
 ### Golang ethos:
@@ -64,13 +62,13 @@ The programming world is seemingly divided into 2 school of thoughts
 1. Attacking the problem from the __top__
 2. Attacking the problem from the __bottom__
 
-This is one way of classifying the languages. 
-Languages that attack the problem from the top, deal with the problem at hand at its most complex manifestation, hence need more support from standard libraries & syntactic sugar around basic construct. - More often than not the libraries pack a lot more code than is required. But since the code is easier to grasp and maintain its much more popular. If you are tackling the problem at highest level the tools ought to be evolved and simpler to use.
+Thats just one more way of classifying the languages.
 
-While languages that attack the problem from the bottom need the programmer to have a sound understanding of lower level constructs but have to write much less code to achieve the same result. Such languages are also minimalist, offer simple syntax and less prone to the problems of dependencies. More experienced programmers tend to subscribe to this school of thought.
+Languages that attack the problem from the top, deal with the problem at hand at its most complex manifestation, hence need more support from standard libraries & syntactic sugar around basic construct, consequentially a feature rich language - More often than not the libraries pack a lot more code than is required. But since the code is easier to grasp and maintain its much more popular. If you are tackling the problem at highest level the tools ought to be evolved and simpler to use.
 
-__Example__ : Lets say you had to make a chat server, Languages like C# would offer std libraries that can let you be agnostic to the lower level drudgeries (socket programmig, threads/thread pools), but do get a lot of code that is just frills and fancies (if you had to build a simple chat server
-) from the libraries they are using. 
+While languages that attack the problem from the bottom need the programmer to have a sound understanding of lower level constructs but have to write much less code to achieve the same result. Such languages are also minimalist, offer simple syntax and less prone to the problems of dependencies. More experienced programmers tend to subscribe to this school of thought. It is found that such languages have far less frills & only provide features that are utmost necessary.
+
+__Example__ : Lets say you had to make a chat server, Languages like C# would offer std libraries that can let you be agnostic to the lower level drudgeries (socket programmig, threads/thread pools), but do get a lot of code that is just frills and fancies from the libraries they are using. 
 Go offers you more control letting you handle sockets and thread pools using language constructs instead of pre-written code. This makes Go code leaner but only if you know how to use those constructs!
 
 
