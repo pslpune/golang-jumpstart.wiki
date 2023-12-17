@@ -1,16 +1,15 @@
-GoLang training, and the need of it :
+Origins of GoLang
 ----
 ![](https://imgs.search.brave.com/Fd6_FknGGmF4bOUPC1Ga3rv3U_oaRO1r2yKOrwd4yas/rs:fit:860:0:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZWNvZGVjYW1w/Lm9yZy9uZXdzL2Nv/bnRlbnQvaW1hZ2Vz/L3NpemUvdzIwMDAv/MjAyMS8xMC9nb2xh/bmcucG5n)
 
 Go was created as an attempt to provide a single language that combined __efficient compilation, efficient execution, and ease of programming.__ In the last few years, Go’s rise in popularity has demonstrated that it has definitely filled a need in the software development community. By the time you are done, you will have a solid understanding of how Go might be able to help you reach your goals.
 
-[GoLang]() was conceived in September 2007 by Robert Greisemer, Rob Pike, Ken Thompson all @ Google. The language was announced and became public 2009, November. _The goals of the language was to become effective and efficient in compilation and execution and effective in writing reliable robusts programs_
+[GoLang]() was conceived in September 2007 by `Robert Greisemer, Rob Pike, Ken Thompson` all @ Google. The language was announced and became public 2009, November. _The goals of the language was to become effective and efficient in compilation and execution and effective in writing reliable robusts programs_
 
 ![golang_origins](https://github.com/pslpune/learning-golang/assets/9498505/b4cd7857-c663-49dc-88e9-86ee49d02175)
 
 ### Golang usecases:
 -----
-
 
 Go is especially suitable to build 
 1. Networked servers
@@ -27,7 +26,6 @@ Its actually become a replacement for untyped dynamic scripting languages - beca
 
 ### Golang ethos:
 -----
-
 
 Go was actually borne out of frustration of several software systems @ Google that were suffering an `explosion of complexity.` - ofcourse this problem is in no way unique to Google, but as Rob Pike put it - `Complexity is multiplicative` fixing a problem by making one part of the system much more complex, slowly but surely adds complexity to other parts of the system. With a constant pressure to add features, edit code & ship code its easy to neglect simplicity.
 
