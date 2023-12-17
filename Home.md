@@ -9,6 +9,7 @@ Go was created as an attempt to provide a single language that combined __effici
 
 ### Golang usecases:
 -----
+![golang_origins](https://github.com/pslpune/learning-golang/assets/9498505/b4cd7857-c663-49dc-88e9-86ee49d02175)
 
 Go is especially suitable to build 
 1. Networked servers
