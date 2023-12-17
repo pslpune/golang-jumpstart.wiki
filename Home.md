@@ -1,7 +1,12 @@
 Index of topics
 ----
+
 For PSL candidates in Pune who have decent exposure to programming, but are looking fwd. to get on the GoLang bandwagon. Since Go requires one to have shift in the mindset if from the C#, Javscript, python or similar background, this course is hence designed to be entirely hands-on. 
 We would employ the piece-meal approach where we deal with topics and then subsequently do the hands on immediately following it, rather than reserving the hands-on as a addon at the last.
+
+The course is followed by an assessment - where all the candidates would have to undergo a timeboxed handson test. For a selected few we then plan to also propose a project entailing an IoT prototype. A prototype of such nature would then have development on the complete stack - Hardware, Embedded, Cloudware, Web
+
+
 
 | Topic       | Subtopics     |
 | ----------- | -----------  |
