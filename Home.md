@@ -1,6 +1,6 @@
 Index of topics
 ----
-For PSL candidates in Pune who have decent exposure to programming, but are looking fwd. to get on the GoLang bandwagon. Since Go requires one to have shift in the mindset if you come from C#, Javscript, python or similar background, this course is designed to be entirely hands-on intensive. 
+For PSL candidates in Pune who have decent exposure to programming, but are looking fwd. to get on the GoLang bandwagon. Since Go requires one to have shift in the mindset if from the C#, Javscript, python or similar background, this course is hence designed to be entirely hands-on. 
 We would employ the piece-meal approach where we deal with topics and then subsequently do the hands on immediately following it, rather than reserving the hands-on as a addon at the last.
 
 | Topic       | Subtopics     |
@@ -84,13 +84,15 @@ __The programming world is seemingly divided into 2 school of thoughts__
 
 Thats just one more way of classifying the languages.
 
-Languages that attack the problem from the top, deal with the problem at hand at its most complex manifestation, hence need more support from standard libraries & syntactic sugar around basic construct, consequentially a feature rich language - More often than not the libraries pack a lot more code than is required. But since the code is easier to grasp and maintain its much more popular. If you are tackling the problem at highest level the tools ought to be evolved and simpler to use.
+Languages that attack the problem from the top, deal with the problem at hand at its most complex manifestation, hence need more support from standard libraries & syntactic sugar around basic construct, consequentially a feature rich language - More often than not the libraries pack a lot more code than is required. But since the code is easier to grasp and maintain its much more popular. If you are tackling the problem at highest level the tools ought to be evolved.
 
 While languages that attack the problem from the bottom need the programmer to have a sound understanding of lower level constructs but have to write much less code to achieve the same result. Such languages are also minimalist, offer simple syntax and less prone to the problems of dependencies. More experienced programmers tend to subscribe to this school of thought. It is found that such languages have far less frills & only provide features that are utmost necessary.
 
 __Example__ : Lets say you had to make a chat server, Languages like C# would offer std libraries that can let you be agnostic to the lower level drudgeries (socket programmig, threads/thread pools), but do get a lot of code that is just frills and fancies from the libraries they are using. 
 Go offers you more control letting you handle sockets and thread pools using language constructs instead of pre-written code. This makes Go code leaner but only if you know how to use those constructs!
 
+Walkthru sample GoLang code
+----
 
 
 References
