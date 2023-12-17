@@ -11,7 +11,8 @@ Index of topics
 | Interfaces | concept, interface types, interface satisfaction, type assertioons, type switches, Miscelleneous advice |
 | Go routines & channels | concept, concurrency in go, demo, goroutines, channels, multiplexing, looping thru channels, cancellation & interrupts, handson|
 | Packages & go tooling | Introduction, import paths, module declarations, blank imports, Go tool |
-
+| Testing | go test tool, testing functions, coverage, benchmarking |
+| Documentation | go doc tool |
 
 Origins of GoLang
 ----
