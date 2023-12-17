@@ -69,7 +69,7 @@ If at all I had list the features of Go here are they
 
 You can see it has comparitvely less features, and is unlikely to add anymore.
 
-If I had to list the features that aren't offered :
+If I had to list the features that __aren't__ offered :
 
 1. :x:  Implicit numeric conversions
 2. :x: Constructors / destructors
