@@ -7,6 +7,11 @@ Index of topics
 | Basic data types | Integers, Floats, bool, strings, constants |
 | Composite types | Arrays, slices, maps, structs |
 | Functions | Declarations, recursions, multiple return values, errors, function values, anonymous functions, variadic functions, defer, panic & recover |
+| Methods | declarations, pointer receivers, struct embedding, values & expressions, encapsulation | 
+| Interfaces | concept, interface types, interface satisfaction, type assertioons, type switches, Miscelleneous advice |
+| Go routines & channels | concept, concurrency in go, demo, goroutines, channels, multiplexing, looping thru channels, cancellation & interrupts, handson|
+| Packages & go tooling | Introduction, import paths, module declarations, blank imports, Go tool |
+
 
 Origins of GoLang
 ----
