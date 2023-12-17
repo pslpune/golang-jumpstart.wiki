@@ -58,9 +58,7 @@ If I had to list the features that aren't offered :
 9. Function annotations
 10. Thread local storage 
 
-![variable declared but not used](https://imgs.search.brave.com/WYs1MAHx7D1nL1lZbDdLWmWe3oQH7fxUczB90F4YiVk/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/YXZtOXZmdWppcXIz/MS5wbmc_d2lkdGg9/NjQwJmNyb3A9c21h/cnQmYXV0bz13ZWJw/JnM9NzUxYmE3OTlm/OTViMDMzODQ5ZTEx/MmYyODgzMzQzY2M1/MjVmMmMxZA)
-
-The programming world is seemingly divided into 2 school of thoughts
+__The programming world is seemingly divided into 2 school of thoughts__
 
 1. Attacking the problem from the __top__
 2. Attacking the problem from the __bottom__
