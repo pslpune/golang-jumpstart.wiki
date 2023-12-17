@@ -6,10 +6,11 @@ Go was created as an attempt to provide a single language that combined __effici
 
 [GoLang]() was conceived in September 2007 by Robert Greisemer, Rob Pike, Ken Thompson all @ Google. The language was announced and became public 2009, November. _The goals of the language was to become effective and efficient in compilation and execution and effective in writing reliable robusts programs_
 
+![golang_origins](https://github.com/pslpune/learning-golang/assets/9498505/b4cd7857-c663-49dc-88e9-86ee49d02175)
 
 ### Golang usecases:
 -----
-![golang_origins](https://github.com/pslpune/learning-golang/assets/9498505/b4cd7857-c663-49dc-88e9-86ee49d02175)
+
 
 Go is especially suitable to build 
 1. Networked servers
