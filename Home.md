@@ -1,5 +1,8 @@
 Index of topics
 ----
+For PSL candidates in Pune who have decent exposure to programming, but are looking fwd. to get on the GoLang bandwagon. Since Go requires one to have shift in the mindset if you come from C#, Javscript, python or similar background, this course is designed to be entirely hands-on intensive. 
+We would employ the piece-meal approach where we deal with topics and then subsequently do the hands on immediately following it, rather than reserving the hands-on as a addon at the last.
+
 | Topic       | Subtopics     |
 | ----------- | -----------  |
 | Preface/Intro | Origins of Go, Overview of a Go Project |
