@@ -28,9 +28,9 @@ Origins of GoLang
 ----
 ![](https://imgs.search.brave.com/Fd6_FknGGmF4bOUPC1Ga3rv3U_oaRO1r2yKOrwd4yas/rs:fit:860:0:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZWNvZGVjYW1w/Lm9yZy9uZXdzL2Nv/bnRlbnQvaW1hZ2Vz/L3NpemUvdzIwMDAv/MjAyMS8xMC9nb2xh/bmcucG5n)
 
-Go was created as an attempt to provide a single language that combined __efficient compilation, efficient execution, and ease of programming.__ In the last few years, Go’s rise in popularity has demonstrated that it has definitely filled a need in the software development community. By the time you are done, you will have a solid understanding of how Go might be able to help you reach your goals.
+[Go](https://go.dev/) was created as an attempt to provide a single language that combined __efficient compilation, efficient execution, and ease of programming.__ In the last few years, Go’s rise in popularity has demonstrated that it has definitely filled a need in the software development community. By the time you are done, you will have a solid understanding of how Go might be able to help you reach your goals.
 
-[GoLang]() was conceived in September 2007 by `Robert Greisemer, Rob Pike, Ken Thompson` all @ Google. The language was announced and became public 2009, November. _The goals of the language was to become effective and efficient in compilation and execution and effective in writing reliable robusts programs_
+[GoLang](https://go.dev/) was conceived in September 2007 by `Robert Greisemer, Rob Pike, Ken Thompson` all @ Google. The language was announced and became public `2009, November`. _The goals of the language was to become effective and efficient in compilation and execution and effective in writing reliable robusts programs._
 
 ![golang_origins](https://github.com/pslpune/learning-golang/assets/9498505/b4cd7857-c663-49dc-88e9-86ee49d02175)
 
@@ -43,7 +43,7 @@ Go is especially suitable to build
 3. Machine learning applications
 4. Internet of things applications
 
-Its actually become a replacement for untyped dynamic scripting languages - because it balances expansiveness & safety. In comparison to these languages
+It actually become a replacement for _untyped dynamic scripting languages_, cause it balances `expansiveness & safet`y. In comparison to these languages
 
 1. Go runs / compiles much faster
 2. Suffers far few crashes due to unexpected type errors 
