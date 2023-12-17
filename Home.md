@@ -1,3 +1,10 @@
+A course on GoLang
+----
+| Topic       | Duration     |
+| ----------- | -----------  |
+| Header      | Title        |
+| Paragraph   | Text         |
+
 Origins of GoLang
 ----
 ![](https://imgs.search.brave.com/Fd6_FknGGmF4bOUPC1Ga3rv3U_oaRO1r2yKOrwd4yas/rs:fit:860:0:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZWNvZGVjYW1w/Lm9yZy9uZXdzL2Nv/bnRlbnQvaW1hZ2Vz/L3NpemUvdzIwMDAv/MjAyMS8xMC9nb2xh/bmcucG5n)
