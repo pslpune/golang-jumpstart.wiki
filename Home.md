@@ -1,4 +1,4 @@
-A course on GoLang
+Index of topics
 ----
 | Topic       | Subtopics     |
 | ----------- | -----------  |
@@ -18,7 +18,7 @@ Go was created as an attempt to provide a single language that combined __effici
 
 ![golang_origins](https://github.com/pslpune/learning-golang/assets/9498505/b4cd7857-c663-49dc-88e9-86ee49d02175)
 
-### Golang usecases:
+Golang usecases:
 -----
 
 Go is especially suitable to build 
@@ -34,7 +34,7 @@ Its actually become a replacement for untyped dynamic scripting languages - beca
    
 ![Benefits of using Go](https://rickscloud.com/wp-content/uploads/2022/05/Go-Vs.-Python-3.jpg)
 
-### Golang ethos:
+Golang ethos:
 -----
 
 Go was actually borne out of frustration of several software systems @ Google that were suffering an `explosion of complexity.` - ofcourse this problem is in no way unique to Google, but as Rob Pike put it - `Complexity is multiplicative` fixing a problem by making one part of the system much more complex, slowly but surely adds complexity to other parts of the system. With a constant pressure to add features, edit code & ship code its easy to neglect simplicity.
@@ -82,7 +82,7 @@ Go offers you more control letting you handle sockets and thread pools using lan
 
 
 
-### References:
+References:
 -----
 
 - [The Go Programming Language, Alan Donovan](https://imgs.search.brave.com/gAjIB_VvuxyTmEycG5oUeAK-aONAJUpBR5ihltD1I4w/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2Y0LzY2/Lzc4L2Y0NjY3ODUw/MTBkMDlmNmI1YTNl/MDM3MGY3YTI1MWQ2/LmpwZw)
