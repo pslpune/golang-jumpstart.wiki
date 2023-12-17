@@ -47,16 +47,16 @@ You can see it has comparitvely less features, and is unlikely to add anymore.
 
 If I had to list the features that aren't offered :
 
-1. Implicit numeric conversions
-2. Constructors / destructors
-3. Operator overloading 
-4. Default parameter values
-5. Inheritance 
-6. Generics
-7. Exceptions
-8. Macros
-9. Function annotations
-10. Thread local storage 
+1. :x:  Implicit numeric conversions
+2. :x: Constructors / destructors
+3. :x: Operator overloading 
+4. :x: Default parameter values
+5. :x: Inheritance 
+6. :x: Generics
+7. :x: Exceptions
+8. :x: Macros
+9. :x: Function annotations
+10. :x: Thread local storage 
 
 __The programming world is seemingly divided into 2 school of thoughts__
 
