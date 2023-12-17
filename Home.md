@@ -26,6 +26,7 @@ Its actually become a replacement for untyped dynamic scripting languages - beca
 ### Golang ethos:
 -----
 
+
 Go was actually borne out of frustration of several software systems @ Google that were suffering an `explosion of complexity.` - ofcourse this problem is in no way unique to Google, but as Rob Pike put it - `Complexity is multiplicative` fixing a problem by making one part of the system much more complex, slowly but surely adds complexity to other parts of the system. With a constant pressure to add features, edit code & ship code its easy to neglect simplicity.
 
 Simplicity requires more work at the onset of the project and more discipline as we move ahead in the course of the project. With sufficient effort its possible to have a `good change` accomodate without comprimising `conceptual integrity` of the design.
