@@ -1,9 +1,9 @@
 A course on GoLang
 ----
-| Topic       | Duration     |
+| Topic       | Subtopics     |
 | ----------- | -----------  |
-| Header      | Title        |
-| Paragraph   | Text         |
+| Preface/Intro | Origins of Go, Overview of a Go Project |
+| Program structure | Names, declaration, variables, assignments, types, packages, scopes|
 
 Origins of GoLang
 ----
