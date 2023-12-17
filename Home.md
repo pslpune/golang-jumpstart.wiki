@@ -6,8 +6,6 @@ We would employ the piece-meal approach where we deal with topics and then subse
 
 The course is followed by an assessment - where all the candidates would have to undergo a timeboxed handson test. For a selected few we then plan to also propose a project entailing an IoT prototype. A prototype of such nature would then have development on the complete stack - Hardware, Embedded, Cloudware, Web
 
-
-
 | Topic       | Subtopics     |
 | ----------- | -----------  |
 | Preface/Intro | Origins of Go, Overview of a Go Project |

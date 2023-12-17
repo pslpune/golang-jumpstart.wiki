@@ -1,4 +1,4 @@
 ### Introduction to the lecturer
 ------
 
-![Middleagedprogrammer](https://imgs.search.brave.com/DmXkqKNZnLD5-ZJf27DxqGUd3xDZpzEvGP0jOcXWaC4/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/bWlkZGxlYWdlc29m/dHdhcmVkZXZlbG9w/bWVudGJlbGlrZS12/MC1udzNnb3ZhNXZp/dmIxLmpwZz93aWR0/aD02NDAmY3JvcD1z/bWFydCZhdXRvPXdl/YnAmcz0yNWU3YjNj/NWZkNTdjMjI2NDI2/ZDU5ZGJkN2UzZWFj/Njg2YjA0ZTE0)
+![Profile](https://media.licdn.com/dms/image/D4D03AQGc5F_d5Qx_Mg/profile-displayphoto-shrink_800_800/0/1682402399637?e=1708560000&v=beta&t=-mPD81MmtMBDE-QOmK6uRcwtKWPOG_4sbXrYiHAxzHU)
