@@ -36,12 +36,12 @@ Simplicity requires more work at the onset of the project and more discipline as
 Go project includes the __language itself, tools, standard libraries, and the radical idea of simplicity.__
 If at all I had list the features of Go here are they 
 
-1. Garbage collection 
-2. Package system
-3. First class functions [Stackoverflow](https://stackoverflow.com/questions/5178068/what-is-a-first-class-citizen-function)
-4. Lexical scope [See here on stackoverflow](https://stackoverflow.com/questions/1047454/what-is-lexical-scope)
-5. A system call interface
-6. Immutable strings in which the text is generally encoded in UTF-8
+1. :heavy_check_mark: Garbage collection 
+2. :heavy_check_mark: Package system
+3. :heavy_check_mark: First class functions [Stackoverflow](https://stackoverflow.com/questions/5178068/what-is-a-first-class-citizen-function)
+4. :heavy_check_mark: Lexical scope [See here on stackoverflow](https://stackoverflow.com/questions/1047454/what-is-lexical-scope)
+5. :heavy_check_mark: A system call interface
+6. :heavy_check_mark: Immutable strings in which the text is generally encoded in UTF-8
 
 You can see it has comparitvely less features, and is unlikely to add anymore.
 
