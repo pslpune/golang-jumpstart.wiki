@@ -4,6 +4,9 @@ A course on GoLang
 | ----------- | -----------  |
 | Preface/Intro | Origins of Go, Overview of a Go Project |
 | Program structure | Names, declaration, variables, assignments, types, packages, scopes|
+| Basic data types | Integers, Floats, bool, strings, constants |
+| Composite types | Arrays, slices, maps, structs |
+| Functions | Declarations, recursions, multiple return values, errors, function values, anonymous functions, variadic functions, defer, panic & recover |
 
 Origins of GoLang
 ----
