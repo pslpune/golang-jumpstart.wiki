@@ -13,6 +13,8 @@ Index of topics
 | Packages & go tooling | Introduction, import paths, module declarations, blank imports, Go tool |
 | Testing | go test tool, testing functions, coverage, benchmarking |
 | Documentation | go doc tool |
+| Assessment | A hands on timeboxed coding exercise to test your understanding |
+| Live Project | Building a full stack live IoT prototype |
 
 Origins of GoLang
 ----
