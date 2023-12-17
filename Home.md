@@ -94,6 +94,7 @@ Go offers you more control letting you handle sockets and thread pools using lan
 Walkthru sample GoLang code
 ----
 
+We need NOT get into the details of understanding what the code actually does, but this can help you see, firsthand the nature / structure of any golang project. The lecturer will take you thru all the sections one-by-one and help you build a mindmap of how a typical go code looks like.
 
 References
 -----
