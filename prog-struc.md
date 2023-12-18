@@ -81,5 +81,45 @@ var name, email, location string // name = "" ,email = "" , location =""
 var delay, ok, name =  3.5, true, "niranjan"
 ```
 
-    Short variable declarations
+Short variable declarations
 -------
+
+__Only within the functions__ there is what is called as the short hand of the above variable declaration. Type of the variable here is omitted and inferred from the assignment expression 
+
+```go
+freq := rand.Float() * 3.0
+t := 0.0
+```
+As you can notice this a popular choice of declaring local variables with most of the Go programmers. 
+Short declaration also applies to multi-declaratio
+
+```go
+i,j := 0,3
+```
+
+Short hand declarations can also be used when calling functions 
+```go 
+f, err := os.Open("path/to/file", 667)
+```
+
+A subtle but important point, that short hand declaration does not necessarily always declare new variables on the left side. If the variable with the same name is already declared within the same lexical scope, then it only assigns. 
+
+```go
+f, err := os.Open("path/to/file", 667)
+f2, err := os.Create("path/to/someother/file")
+```
+
+As you can see, err here was declared on the previous line, but in the following one it actually only assigns the value to the `err` variable. There is a caveat though in this. Following code would not compile.
+
+```go
+f, err := os.Open("path/to/file", 667)
+f, err := os.Create("path/to/someother/file")
+```
+Atleast one variable on the left should be a new declaration - compiler will flag this an error. Correct way is as below. 
+
+```go
+f, err := os.Open("path/to/file", 667)
+f, err = os.Create("path/to/someother/file") // pure assignment statement
+```
+
+
