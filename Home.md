@@ -105,3 +105,4 @@ References
 - [The Go Programming Language, Alan Donovan](https://imgs.search.brave.com/gAjIB_VvuxyTmEycG5oUeAK-aONAJUpBR5ihltD1I4w/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2Y0LzY2/Lzc4L2Y0NjY3ODUw/MTBkMDlmNmI1YTNl/MDM3MGY3YTI1MWQ2/LmpwZw)
 - [Concurrency in Go, Katherine Cox](https://imgs.search.brave.com/KgH5kmHz754_GWrpjz3aeHZ9Udp2B4bhkJd-4g1q6ZQ/rs:fit:860:0:0/g:ce/aHR0cHM6Ly93d3cu/ZHltb2Nrcy5jb20u/YXUvUGFnZXMvSW1h/Z2VIYW5kbGVyLmFz/aHg_cT05NzgxNDkx/OTQxMTk1Jnc9Jmg9/NTcw)
 - [About Go Modules @Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-use-go-modules)
+- [Packages in Go](https://www.digitalocean.com/community/tutorials/how-to-write-packages-in-go)
