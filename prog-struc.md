@@ -72,3 +72,15 @@ Either the type or the expression part of it can be omitted __but not both__. If
 - incase of interface and reference types = nil (slice, channel, map, function)
 - incase of aggregates - struct,array it has all zero value of the elements 
   
+> The "zero" vaue mechanism is very helpful in that it assigns a well defined value to any variable the moment it is initialized, and that there isnt anything called as `undefined` variable in Go
+
+Its possible to declare multiple variables in a single statment when there are more than one variable that needs intialization.
+
+```go
+var name, email, location string // name = "" ,email = "" , location =""
+var delay, ok, name =  3.5, true, "niranjan"
+```
+
+    Short variable declarations
+    ----
+    
