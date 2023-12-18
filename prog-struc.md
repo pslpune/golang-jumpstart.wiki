@@ -123,3 +123,26 @@ f, err = os.Create("path/to/someother/file") // pure assignment statement
 ```
 
 
+Func declarations
+----
+Any function / procedure has 3 components, - signature, body, call. Here since we are discussing declarations we focus on signature. A signature has 
+
+- Name of the function 
+- Parameters it takes in
+- return values tha it spits out 
+
+```go
+func DoThis(param1 string, param2 int, flag bool) (int, error){
+
+}
+```
+As you can notice, in Go there can be multiple return values. The `func` keyword is important. Also Go has made functions as furst class citizens and that they can passed into other function as params.
+
+
+Any function has the signature, body, call - we focus on the signature here 
+functions signature, func keyword 
+functions are able to return 2 or more values
+functions are first class citizens - can be passed around as params
+variable number of params - variadic functions 
+named return type
+methods are functions 
