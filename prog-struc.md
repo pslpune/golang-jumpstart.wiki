@@ -43,3 +43,32 @@ Preferred
 Not preferred
 - :x: quote_rune_toASCII
 - :x: QuoteRuneToAscii
+
+Declarations
+----
+
+A declaration names an entity, and specifies some/all of its properties. There are 4 major kinds of declarations 
+
+1. var
+2. const
+3. type 
+4. func
+
+Go program is stored in one / more `.go` files. Each file begins with a package declaration that specifies which package is the file part of.
+
+
+Variable declarations
+----
+
+A `var` declaration creates a variable of a particular type, attaches a name to it and sets its initial value. 
+
+```
+var name type = expression
+```
+Either the type or the expression part of it can be omitted __but not both__. If the type is omitted the initializer expression can help identify the type while if the initializer expression is omitted then the variable would be assigned the respective `zero` value
+
+- incase of numerals = 0
+- incase of strings = ""
+- incase of interface and reference types = nil (slice, channel, map, function)
+- incase of aggregates - struct,array it has all zero value of the elements 
+  
