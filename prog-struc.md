@@ -81,5 +81,5 @@ var name, email, location string // name = "" ,email = "" , location =""
 var delay, ok, name =  3.5, true, "niranjan"
 ```
 
-- Short variable declarations
-----
+    Short variable declarations
+-------
