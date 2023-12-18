@@ -36,9 +36,10 @@ Conventionally - Go prgrammers use short, very short names : though there is no 
 Also Go programmers prefer camel case when forming names with 2 or more words. Also acronyms are all caps!
 
 Preferred
-:heavy_check_mark: QuoteRuneToASCII
-:heavy_check_mark: quoteRuneToASCII
+
+- :heavy_check_mark: QuoteRuneToASCII
+- :heavy_check_mark: quoteRuneToASCII
 
 Not preferred
-:x: quote_rune_toASCII
-:x: QuoteRuneToAscii
+- :x: quote_rune_toASCII
+- :x: QuoteRuneToAscii
