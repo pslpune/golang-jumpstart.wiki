@@ -22,6 +22,11 @@ The course is followed by an assessment - where all the candidates would have to
 | Assessment | A hands on timeboxed coding exercise to test your understanding |
 | Live Project | Building a full stack live IoT prototype |
 
+Tools and setup 
+----
+
+Apart from the local environment (which is still, surprisingly) the defacto choice of most the developers, lecturer would be using [Github Codespaces](https://github.com/features/codespaces/) as that would agnostic of the location he is from. We encourage the students to also checkout [Go playground](https://go.dev/play/) or the  [Better Go Playground](https://goplay.tools/).  These are handier when it comes to get your hands dirty for the first time. Unless ofcourse you are a seasoned GoLang developer then in that case you shouldnt be in this classroom in the first place :smile:
+
 Origins of GoLang
 ----
 ![](https://imgs.search.brave.com/Fd6_FknGGmF4bOUPC1Ga3rv3U_oaRO1r2yKOrwd4yas/rs:fit:860:0:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZWNvZGVjYW1w/Lm9yZy9uZXdzL2Nv/bnRlbnQvaW1hZ2Vz/L3NpemUvdzIwMDAv/MjAyMS8xMC9nb2xh/bmcucG5n)
