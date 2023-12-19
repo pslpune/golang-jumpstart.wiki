@@ -136,13 +136,41 @@ func DoThis(param1 string, param2 int, flag bool) (int, error){
 
 }
 ```
-As you can notice, in Go there can be multiple return values. The `func` keyword is important. Also Go has made functions as furst class citizens and that they can passed into other function as params.
+As you can notice, in Go there can be multiple return values. The `func` keyword is important. Also Go has made functions as first class citizens and that they can passed into other function as params.
+
+```go
+func SummTop(a,b) int {
+    // summation of number from b-a but the first 2 values
+}
+func SummBottom(a,b) int {
+    // Summation of number from b-a but last 2 values
+}
+func Amplify(a,b int Summation func(a,b int)int) int {
+   return 4*Summation(a,b) 
+}
+
+func main(){
+    Amplify(3,10, SummBottom) // almost a polymorphic behaviour 
+}
+```
+As you can notice this lets you keep the context where it is and move around an entire function along just like it was polymorphic. 
+Whats interesting in Go is that you can have functions with variable number of arguments calling it. When specifying about the params we indicate variable params as so
+
+```go
+func Concatenate(texts ...string) string {
+    for _, s := range texts ...{
+
+    }
+}
+```
+Return types of the functions can be named in Go. This saves us declaring the variables for return inside the function. 
+
+```go
+func SomeCalculation(a, b float) (result int, e error){
+    result  = a+b 
+    e =nil
+    return result, e
+}
+```
 
 
-Any function has the signature, body, call - we focus on the signature here 
-functions signature, func keyword 
-functions are able to return 2 or more values
-functions are first class citizens - can be passed around as params
-variable number of params - variadic functions 
-named return type
-methods are functions 
