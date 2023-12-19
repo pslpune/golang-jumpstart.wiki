@@ -214,3 +214,45 @@ t := Celcius(0.0)
 f = Fahrenheit(t) // you made your intentions clear here, you want a forced conversion disregarding the temp scales.
 ```
 The value above would be now 0 deg Fahrenheit, perhaps not was intended in real world, but since you have made an explicit conversion its assumed thats what you intend.
+
+Package & Files
+----
+
+Packages serve as the same purpose as the libraries / modules in other languages. - supporting 
+
+1. Modularity
+2. Re-Use 
+3. Encapsulation
+4. Separate compilation 
+
+Source code in a package resides in one / more `.go` files usually in a directory whose name resembles the import path. Creating a new package under a module is as simple as creating a directory under a module and has atleast one go file with `package <name>`
+
+In directory tempconv we make this go file & begin by specifying package name `tempconv`. For all future references our package can be referred by anyone on the internet as "module/path/package_name". So for example If I have a module registered as `github.com/kneerunjun/services` and the below package can be publicly referred to as `github.com/kneerunjun/services/tempconv`
+
+```go
+package tempconv
+
+import "fmt"
+
+type Celcius float64 
+type Fahrenheit float64 
+
+const (
+    AbsoluteZeroC Celcius  = -273.15
+    FreezingC Celcius = 0.0
+    BoilingC Celcius = 100.0
+)
+func CToF(c Celcius) Fahrenheit {
+    return Fahrenheit(c *9/5+32)
+}
+func FtoC(f Fahrenheit) Celcius {
+    return Celcius((f-32)*5/9)
+}
+```
+Package initilization begins by initializing the package level variables in order which they are declared, except that the dependencies are resolved first. If the package has multiple go files they are compiled in a sequence sorted by the go tool.
+
+Every package then also has the `init` function which isnt actually callable but is called internall whenever the package is being initialized. Typical tasks that can be done inside the `init` function are
+
+1. log setup , config
+2. reading environment variables
+3. testing database singular connections 
