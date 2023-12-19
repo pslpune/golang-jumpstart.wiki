@@ -186,3 +186,31 @@ In any program there are variables that have the same representation but signify
 
 > A type declaration defines a new named type that has the same underlying type as an existing type. Such that they cannot be unintentionally mixed and used for the same purpose.
 
+```go
+import "fmt"
+
+// 2 types of floats, same underlying types but different domain representations 
+// this is it  avoid mixing and interchangeably using the value without conversion 
+type Celcius float64 
+type Fahrenheit float64 
+
+const (
+    AbsoluteZeroC Celcius  = -273.15
+    FreezingC Celcius = 0.0
+    BoilingC Celcius = 100.0
+)
+func CToF(c Celcius) Fahrenheit {
+    return Fahrenheit(c *9/5+32)
+}
+func FtoC(f Fahrenheit) Celcius {
+    return Celcius((f-32)*5/9)
+}
+```
+
+`Celcius` and `Fahrenheit` have the same underlying type but they cannot be compared in an arithmetic expression. Distinguishing the types on their domain representaion makes it possible to avoid inadvertently combining 2 values of temperatures on different scales. If you had to force convert the values - disregarding the scales of temperature you would have to make an explicit conversion 
+
+```go
+t := Celcius(0.0)
+f = Fahrenheit(t) // you made your intentions clear here, you want a forced conversion disregarding the temp scales.
+```
+The value above would be now 0 deg Fahrenheit, perhaps not was intended in real world, but since you have made an explicit conversion its assumed thats what you intend.
