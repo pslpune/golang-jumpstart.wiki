@@ -25,7 +25,7 @@ The course is followed by an assessment - where all the candidates would have to
 Tools and setup 
 ----
 
-Apart from the local environment (which is still, surprisingly) the defacto choice of most the developers, lecturer would be using [Github Codespaces](https://github.com/features/codespaces/) as that would agnostic of the location he is from. We encourage the students to also checkout [Go playground](https://go.dev/play/) or the  [Better Go Playground](https://goplay.tools/).  These are handier when it comes to get your hands dirty for the first time. Unless ofcourse you are a seasoned GoLang developer then in that case you shouldnt be in this classroom in the first place :smile:
+Apart from the local environment (which is still, surprisingly) the defacto choice of most the developers, lecturer would be using [Github Codespaces](https://github.com/features/codespaces/) as that would agnostic of the location he is from. We encourage the students to also checkout [Go playground](https://go.dev/play/) or the  [Better Go Playground](https://goplay.tools/).  These are handier when it comes to get your hands dirty for the first time. Unless ofcourse you are a seasoned GoLang developer then in that case you shouldnt be in this classroom in the first place :smiley: 
 
 Origins of GoLang
 ----
