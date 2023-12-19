@@ -40,7 +40,7 @@ Preferred
 - :heavy_check_mark: QuoteRuneToASCII
 - :heavy_check_mark: quoteRuneToASCII
 
-Not preferred
+Not preferredooooo
 - :x: quote_rune_toASCII
 - :x: QuoteRuneToAscii
 
