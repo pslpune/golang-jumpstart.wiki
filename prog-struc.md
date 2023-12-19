@@ -173,4 +173,16 @@ func SomeCalculation(a, b float) (result int, e error){
 }
 ```
 
+Type declaration
+----
+
+Type of the variable signifies 
+
+- Data type and the characteristics of the data type (size in the memory) it would be taking on
+- How they are represented internall in the memory 
+- Intrinsic operations that can be performed on them 
+
+In any program there are variables that have the same representation but signify different concecpts. For instance an `int` represents an Integer but it can be a loop index, timestamp, file descriptor, or month. A `string` could be a name, email, color, or location.
+
+> A type declaration defines a new named type that has the same underlying type as an existing type. Such that they cannot be unintentionally mixed and used for the same purpose.
 
