@@ -256,3 +256,77 @@ Every package then also has the `init` function which isnt actually callable but
 1. log setup , config
 2. reading environment variables
 3. testing database singular connections 
+
+Scope
+----
+
+Declaration associates a name with a programming entity, plus where its declared also has a lot of significance. A syntatic block of code is that refers to a code that is surrounded by the curly braces. - function or loop. A name declared inside such a block is not visible outside the block. The block encloses the declarations, and determines their scope.
+
+Braced blocks together with other blocks that are also encapsulating a scope but havent got any braces surrounding are referred to as what is called `lexical scope`
+
+A program often contains multiple declarations of the same name (but not inside the same lexcical scope). Here to determine the preceedence the compiler will prefer the innermost scope (cascaded scope) and the declaration that is innermost will take preceedence when execution in that scope.
+
+```go
+func main(){
+    x:= "hello!"
+    for i :=0; i< len(x);i++{
+        x := x[i]
+        if x != '!' {
+            x := x + 'A'- 'a'
+            fmt.Printf("%c", x) // "HELLO" one character at a time 
+        }
+    }
+}
+```
+Lets pick the distinct lexical scopes in the above snippet
+
+This one is the top local scope under the main function. The `x` declared here belongs to this scope 
+```go
+func main(){
+    x := "hello"
+}
+```
+The for loop creates another one, x declared here (left side of the := operator) belongs to this scope,while the x appearing in `len(x)` and `x[i]` are from the previous scope. - we shall come to this a bit later but for now keep this in mind.
+```go
+for i :=0; i< len(x);i++{
+    x := x[i]
+}
+```
+The if condition then creates the last cascaded one. here  `x + 'A'- 'a'` x in the expression is from the previous scope as well as the `x` in `x != '!'`
+```go
+    if x != '!' {
+        x := x + 'A'- 'a'
+        fmt.Printf("%c", x) // "HELLO" one character at a time 
+    }
+```
+For all practical and general purposes it is very unlikely you would name your variables identical thru cascaded scopes, but this example is to show you how scopes influence the value of the variables and which ones are the referring to.
+
+```go
+var cwd string
+
+func init (){
+    cwd, err := os.Getwd()
+    if err !=nil{
+        log.Fatalf("error getting the working directory %s", err)
+    }
+    log.Printf("current working directory %s", cwd)
+}
+```
+
+Compiler will complain (cwd is declared but not used), with a red squiggly line under `cwd` on the outer scope. Isn't the `cwd` inside `init` being used ?
+`:=` operator would redeclare a new variable local to its scope again with the same name. If you really want to assign cwd, and not declare a new variable you would have to get away from the `:=` operator
+
+```go
+var cwd string
+
+func init (){
+    var err error 
+    cwd, err = os.Getwd()
+    if err !=nil{
+        log.Fatalf("error getting the working directory %s", err)
+    }
+    log.Printf("current working directory %s", cwd)
+}
+```
+
+With the `=` operator err has no valid declaration, and hence to ger around the problem on a separate line we have independently declared `err as error`
