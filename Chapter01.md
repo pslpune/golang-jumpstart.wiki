@@ -330,3 +330,10 @@ func init (){
 ```
 
 With the `=` operator err has no valid declaration, and hence to ger around the problem on a separate line we have independently declared `err as error`
+
+Exercise-01
+----
+
+Along with the lecturer we are going to setup the demo project step by step. At the end of it we would have a simple Http JSON API endpoint running on GO
+This would require you have a environment setup locally or on one of the playgrounds. Alternatively we also encourage you to start using github codedspaces.
+
