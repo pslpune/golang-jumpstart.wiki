@@ -1,3 +1,99 @@
 Strings
 ----
-An immutable sequence of `bytes`, including bytes with value 0 but usually contain huma readable text. Text is interpretted as sequences of unicode code points - `runes`
+
+An immutable sequence of `bytes`, including bytes with value 0 but usually contain human readable text. Text is interpretted as sequences of unicode code points - `runes`
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	name := "Hello World"
+	fmt.Println(name)
+}
+```
+The above program prints `Hello World` - Strings in Go are [Unicode]() compliant and are encoded in [UTF-8](https://naveenr.net/unicode-character-set-and-utf-8-utf-16-utf-32-encoding/) format
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func printBytes(s string) {
+	fmt.Printf("Bytes: ")
+	for i := 0; i < len(s); i++ { //len(s) returns the number of bytes
+		fmt.Printf("%x ", s[i]) // check out the formatter
+	}
+}
+
+func main() {
+	name := "Hello World"
+	fmt.Printf("String: %s\n", name) // check out this formatter - this is used for printing string as is in text
+	printBytes(name)
+}
+```
+Just by changing the format specifier this can print the same string in the byte format.(underlying byte array) -  __as contarary to belief `len(s)` actually gets the length of the bytes and not `characters`. This is odd, Isn't one character = one byte ? , Yes & No not always. 
+Till we are with English / Latin characters the statement above shall hold true. With other characters like `ñ` are composite and greater than 1 byte is required to hold it in memory. But for now here is the output of the above snippet.
+
+```
+String: Hello World
+Bytes: 48 65 6c 6c 6f 20 57 6f 72 6c 64  
+```
+Although printing characters came out to be as expected in the above example, below is a snippet that does not go as per expectations.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func printBytes(s string) {
+	fmt.Printf("Bytes: ")
+	for i := 0; i < len(s); i++ {
+		fmt.Printf("%x ", s[i])
+	}
+}
+
+func printChars(s string) {
+	fmt.Printf("Characters: ")
+	for i := 0; i < len(s); i++ {
+		fmt.Printf("%c ", s[i])
+	}
+}
+
+func main() {
+	name := "Hello World"
+	fmt.Printf("String: %s\n", name)
+	printChars(name)
+	fmt.Printf("\n")
+	printBytes(name)
+	fmt.Printf("\n\n")
+	name = "Señor"
+	fmt.Printf("String: %s\n", name)
+	printChars(name)
+	fmt.Printf("\n")
+	printBytes(name)
+}
+```
+
+```
+String: Hello World
+Characters: H e l l o   W o r l d 
+Bytes: 48 65 6c 6c 6f 20 57 6f 72 6c 64 
+
+String: Señor
+Characters: S e Ã ± o r 
+Bytes: 53 65 c3 b1 6f 72 
+```
+The unicode representaion of `ñ` is `U+00F1` and it occupies 2 bytes when represented in the memory. Hence we need a distinct type that can represent one `displayed` character - which Go calls as `rune`. Lets see Runes next
+
+Rune
+----
+
+A rune is a builtin type in Go and it’s the alias of int32. Rune represents a Unicode code point in Go. It doesn’t matter how many bytes the code point occupies, it can be represented by a rune.
