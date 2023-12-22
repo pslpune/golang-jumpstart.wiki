@@ -113,3 +113,4 @@ References
 - [Packages in Go](https://www.digitalocean.com/community/tutorials/how-to-write-packages-in-go)
 - [About runes, strings, bytes](https://go.dev/blog/strings)
 - [Unicode map](https://www.ssec.wisc.edu/~tomw/java/unicode.html)
+- [Arrays & Slices in Golang](https://golangbot.com/arrays-and-slices/)
