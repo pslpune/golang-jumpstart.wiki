@@ -316,6 +316,15 @@ func main() {
 }
 ```
 
+Numeric types
+----
+
+| Name | Size(Bits) | Description
+| ----- | ---- | ---- |
+| int8 | 8 | represents 8 bit signed integers|
+| int16 | 16 | represents 16 bit signed integers|
+| int32 | 32 | represents 32 bit signed integers|
+| int64 | 64 | represents 64 bit signed integers|
 
 References 
 ----
