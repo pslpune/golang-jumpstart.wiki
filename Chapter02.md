@@ -15,7 +15,7 @@ func main() {
 	fmt.Println(name)
 }
 ```
-The above program prints `Hello World` - Strings in Go are [Unicode]() compliant and are encoded in [UTF-8](https://naveenr.net/unicode-character-set-and-utf-8-utf-16-utf-32-encoding/) format
+The above program prints `Hello World` - Strings in Go are [Unicode](https://www.ssec.wisc.edu/~tomw/java/unicode.html) compliant and are encoded in [UTF-8](https://naveenr.net/unicode-character-set-and-utf-8-utf-16-utf-32-encoding/) format
 
 ```go
 package main
@@ -290,7 +290,29 @@ func main() {
 }
 ```
 
+Bool type
+----
+Boolean values in Go are referred to as `bool` and they (as expected) store either `true or false`
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+	a := true
+	b := false
+	fmt.Println("a:", a, "b:", b)
+	c := a && b
+	fmt.Println("c:", c)
+	d := a || b
+	fmt.Println("d:", d)
+}
+```
+
+
 References 
 ----
 
 - [Introduction to strings in Go, golang bot](https://golangbot.com/strings/)
+- [Basic types in GoLang](https://golangbot.com/types/)
