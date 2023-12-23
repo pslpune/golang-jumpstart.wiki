@@ -9,7 +9,7 @@ The course is followed by an assessment - where all the candidates would have to
 | Topic       | Subtopics     | Chapter |
 | ----------- | -----------  | ---------- |
 | Preface/Intro | Origins of Go, Overview of a Go Project | 
-| Program structure | Names, declaration, variables, assignments, types, packages, scopes| [Chapter-01](/Chapter01)
+| Program structure | Names, declaration, variables, assignments, types, packages, scopes| [Chapter-01](https://github.com/pslpune/golang-jumpstart/wiki/Chapter01)
 | Basic data types | Integers, Floats, bool, strings, constants |
 | Composite types | Arrays, slices, maps, structs |
 | Functions | Declarations, recursions, multiple return values, errors, function values, anonymous functions, variadic functions, defer, panic & recover |
