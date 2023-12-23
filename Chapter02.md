@@ -96,4 +96,117 @@ The unicode representaion of `ñ` is `U+00F1` and it occupies 2 bytes when repre
 Rune
 ----
 
-A rune is a builtin type in Go and it’s the alias of int32. Rune represents a Unicode code point in Go. It doesn’t matter how many bytes the code point occupies, it can be represented by a rune.
+A rune is a builtin type in Go and it’s __the alias of int32.__ Rune represents a Unicode code point in Go. It doesn’t matter how many bytes the code point occupies, it can be represented by a rune. Lets get the output of the same snippet above just that this time we use `[]rune` as the type coverted to.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func printBytes(s string) {
+	fmt.Printf("Bytes: ")
+	for i := 0; i < len(s); i++ {
+		fmt.Printf("%x ", s[i])
+	}
+}
+
+func printChars(s string) {
+	fmt.Printf("Characters: ")
+	runes := []rune(s)
+	for i := 0; i < len(runes); i++ {
+		fmt.Printf("%c ", runes[i])
+	}
+}
+
+func main() {
+	name := "Hello World"
+	fmt.Printf("String: %s\n", name)
+	printChars(name)
+	fmt.Printf("\n")
+	printBytes(name)
+	fmt.Printf("\n\n")
+	name = "Señor"
+	fmt.Printf("String: %s\n", name)
+	printChars(name)
+	fmt.Printf("\n")
+	printBytes(name)
+}
+```
+```
+String: Hello World
+Characters: H e l l o   W o r l d 
+Bytes: 48 65 6c 6c 6f 20 57 6f 72 6c 64 
+
+String: Señor
+Characters: S e ñ o r 
+Bytes: 53 65 c3 b1 6f 72 
+```
+
+Creating strings from slice of bytes/runes
+----
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	byteSlice := []byte{67, 97, 102, 195, 169}//decimal equivalent of {'\x43', '\x61', '\x66', '\xC3', '\xA9'}
+	str := string(byteSlice)
+	fmt.Println(str)
+
+    runeSlice := []rune{0x0053, 0x0065, 0x00f1, 0x006f, 0x0072}
+	str = string(runeSlice)
+	fmt.Println(str)
+}
+```
+
+Length of a string 
+----
+
+As we have seen in prior section the `len` function actually calculates the length of `bytes` in a string and not the characters. This yeilds unexpected results when characters in the string are not strictly latin / english. Hence we have an alternate function under the `utf-8` package `RuneCountInString`
+
+```go
+package main
+
+import (
+	"fmt"
+	"unicode/utf8"
+)
+
+func main() {
+	word1 := "Señor"
+	fmt.Printf("String: %s\n", word1)
+	fmt.Printf("Length: %d\n", utf8.RuneCountInString(word1))
+	fmt.Printf("Number of bytes: %d\n", len(word1))
+
+	fmt.Printf("\n")
+	word2 := "Pets"
+	fmt.Printf("String: %s\n", word2)
+	fmt.Printf("Length: %d\n", utf8.RuneCountInString(word2))
+	fmt.Printf("Number of bytes: %d\n", len(word2))
+}
+```
+```
+String: Señor
+Length: 5
+Number of bytes: 6
+
+String: Pets
+Length: 4
+Number of bytes: 4
+```
+
+String Comparison & Concatenation
+----
+
+
+
+References 
+----
+
+- [Introduction to strings in Go, golang bot](https://golangbot.com/strings/)
