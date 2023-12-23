@@ -1,5 +1,5 @@
 
-### Basic data types
+> Basic data types
 
 In this chapter we familiarize ourselves with the basic in-built types in Go. Using small code snippets we get an idea of what can be done with the types and what is forbidden. Strings is interesting, while other types could be a walkthru.
 
