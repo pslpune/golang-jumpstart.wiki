@@ -335,8 +335,64 @@ Numeric types
 | float64 | 64 | 64 bit floating point numbers|
 
 
+Constants
+----
+
+The term constant in Go is used to denote fixed values such as below. The keyword const is used to declare a constant.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	const a = 50
+	fmt.Println(a)
+}
+```
+There is also another syntax to define a group of constants using a single statement. 
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	const (
+		name = "John"
+		age = 50
+		country = "Canada"
+	)
+	fmt.Println(name)
+	fmt.Println(age)
+	fmt.Println(country)
+
+}
+```
+```
+John
+50
+Canada
+```
+
+Value of the constants can be assigned only once during every run of the program.
+
+```go
+package main
+
+func main() {  
+    const a = 55 //allowed
+    a = 89 //reassignment not allowed
+}
+```
+
 References 
 ----
 
 - [Introduction to strings in Go, golang bot](https://golangbot.com/strings/)
 - [Basic types in GoLang](https://golangbot.com/types/)
+- [Constants in GoLang](https://golangbot.com/constants/)
