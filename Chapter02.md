@@ -379,7 +379,7 @@ John
 Canada
 ```
 
-Value of the constants can be assigned only once during every run of the program.
+Value of the constants can be assigned only once during every run of the program. __Value of the constant has to be known during compile time__
 
 ```go
 package main
@@ -387,8 +387,31 @@ package main
 func main() {  
     const a = 55 //allowed
     a = 89 //reassignment not allowed
+    var a = math.Sqrt(4)   //allowed
+	const b = math.Sqrt(4) //not allowed, since the RHS expressio is evaluated during runtime
 }
 ```
+Untyped constants
+----
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	const n = "Sam"
+	var name = n
+	fmt.Printf("type %T value %v", name, name)
+
+}
+```
+Go is a strongly typed langauge and whether its explicit specification of the type or deduction of the type from the RHS expression, whats a fact is Go needs the type of the variable at compile time.
+
+`var name = n` should have then resulted in compile time error?
+The answer is untyped constants have a default type associated with them and they supply it if and only if a line of code demands it. 
 
 References 
 ----
