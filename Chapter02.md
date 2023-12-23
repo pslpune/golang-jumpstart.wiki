@@ -204,7 +204,91 @@ Number of bytes: 4
 String Comparison & Concatenation
 ----
 
+The `==` operator is enough to compare 2 strings while `+` can help concatenate. Alternatively the `fmt.Sprintf` can also format and then concatenate. Below code snippets are self explanatory
 
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func compareStrings(str1 string, str2 string) {
+	if str1 == str2 {
+		fmt.Printf("%s and %s are equal\n", str1, str2)
+		return
+	}
+	fmt.Printf("%s and %s are not equal\n", str1, str2)
+}
+
+func main() {
+	string1 := "Go"
+	string2 := "Go"
+	compareStrings(string1, string2)
+	
+	string3 := "hello"
+	string4 := "world"
+	compareStrings(string3, string4)
+
+    // simple concatenation 
+    string1 = "Go"
+	string2 = "is awesome"
+	result := string1 + " " + string2
+	fmt.Println(result)
+
+    // concatenation using fmt.Sprintf()
+    string1 := "Go"
+	string2 := "is awesome"
+	result := fmt.Sprintf("%s %s", string1, string2)
+	fmt.Println(result)
+
+}
+```
+
+```
+Go and Go are equal
+hello and world are not equal
+Go is awesome
+Go is awesome
+```
+
+Strings are immutable
+----
+
+String literals arent mutable, in that once assigned a value it cannot be changed, string operations always create a new copy of the original string. If the usecase still demands the string has to be modified, a `[]rune` slice can be used. rune slices are mutable.
+
+```go
+package main
+
+import (  
+    "fmt"
+)
+
+func mutate(s string)string {
+	s[0] = 'a'//any valid unicode character within single quote is a rune 
+	return s
+}
+func main() {  
+    h := "hello"
+    fmt.Println(mutate(h))
+}
+```
+```go
+package main
+
+import (  
+    "fmt"
+)
+
+func mutate(s []rune) string {
+	s[0] = 'a' 
+	return string(s)
+}
+func main() {  
+    h := "hello"
+    fmt.Println(mutate([]rune(h)))
+}
+```
 
 References 
 ----
