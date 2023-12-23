@@ -323,14 +323,16 @@ Numeric types
 | ----- | ---- | ---- |
 | int8 | 8 | represents 8 bit signed integers|
 | int16 | 16 | represents 16 bit signed integers|
-| int32 | 32 | represents 32 bit signed integers|
+| int32 /rune | 32 | represents 32 bit signed integers|
 | int64 | 64 | represents 64 bit signed integers|
 | int | 32/64 | represents 32/64 bit signed integers, depending on the underlying platform|
-| uint8 | 8 | represents 8 bit unsigned integers|
+| uint8 /byte | 8 | represents 8 bit unsigned integers|
 | uint16 | 16 | represents 16 bit unsigned integers|
 | uint32 | 32 | represents 32 bit unsigned integers|
 | uint64 | 64 | represents 64 bit unsigned integers|
 | uint | 32/64 | represents 32/64 bit unsigned integers, depending on the underlying platform|
+| float32 | 32 | 32 bit floating point numbers|
+| float64 | 64 | 64 bit floating point numbers|
 
 
 References 
