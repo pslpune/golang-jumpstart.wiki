@@ -188,6 +188,9 @@ Slices
 ----
 
 Slices are a convenient, flexible thin wrapper atop arrays. Slices do not own data, they just reference an array underneath.
+When using the slicing operator `[:]` left index is inclusive right index is exclusive. 
+
+Example: [1:3] would mean the slice is from index 1 to 3 in inclusive of 1, but not including 3
 
 ```go
 package main
@@ -258,6 +261,31 @@ array after modification to slice nums2 [100 101 80]
 
 Length & Capacity of a slice
 ----
+
+`Length` of the slice is the number of elements in the slice while the `capacity` is the number of elements in the underlying array _starting from the index of the slice_
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	fruitarray := [...]string{"apple", "orange", "grape", "mango", "water melon", "pine apple", "chikoo"}
+	fruitslice := fruitarray[1:3]
+	fmt.Printf("length of slice %d capacity %d", len(fruitslice), cap(fruitslice)) //length of fruitslice is 2 and capacity is 6
+    // any reslicing to the capacity of slice is legal, beyond that it would mean we have an runtime error 
+    fruistlice[:cap(fruitslice)]
+}
+```
+```
+ length of slice 2 capacity 6.
+```
+
+Appending to the slice
+----
+
 
 References
 ----
