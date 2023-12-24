@@ -184,6 +184,80 @@ microsoft google
 AT&T T-Mobile 
 ```
 
+Slices
+----
+
+Slices are a convenient, flexible thin wrapper atop arrays. Slices do not own data, they just reference an array underneath.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	a := [5]int{76, 77, 78, 79, 80}
+	var b []int = a[1:4] //creates a slice from a[1] to a[3]
+	fmt.Println(b)
+
+    c := []int{6, 7, 8}
+    fmt.Println(c)
+}
+```
+Modifying slices
+----
+
+As mentioned before slices do not own any data, and any changes to elements of the slices would mean the underlying array has those changes too. Since slices are just references to an underlying array, there can be multiple slices referencing a single array. Changes to any one reference would mean all the refernces get the changes.
+
+```go
+package main
+
+import (  
+    "fmt"
+)
+
+func main() {  
+    darr := [...]int{57, 89, 90, 82, 100, 78, 67, 69, 59}
+    dslice := darr[2:5]
+    fmt.Println("array before",darr)
+    for i := range dslice {
+        dslice[i]++
+    }
+    fmt.Println("array after",darr) 
+}
+```
+```
+array before [57 89 90 82 100 78 67 69 59]
+array after [57 89 91 83 101 78 67 69 59]
+```
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	numa := [3]int{78, 79 ,80}
+	nums1 := numa[:] //creates a slice which contains all elements of the array
+	nums2 := numa[:]
+	fmt.Println("array before change 1",numa)
+	nums1[0] = 100
+	fmt.Println("array after modification to slice nums1", numa)
+	nums2[1] = 101
+	fmt.Println("array after modification to slice nums2", numa)
+}
+```
+```
+array before change 1 [78 79 80]
+array after modification to slice nums1 [100 79 80]
+array after modification to slice nums2 [100 101 80]
+```
+
+Length & Capacity of a slice
+----
 
 References
 ----
