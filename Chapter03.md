@@ -133,3 +133,76 @@ before passing to function  [5 6 7 8 8]
 inside function  [55 6 7 8 8]
 after passing to function  [5 6 7 8 8]
 ```
+
+Length of an array
+----
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+	a := [...]float64{67.7, 89.8, 21, 78}
+	for i := 0; i < len(a); i++ { //looping from 0 to the length of the array
+		fmt.Printf("%d th element of a is %.2f\n", i, a[i])
+	}
+}
+```
+
+```
+0 th element of a is 67.70
+1 th element of a is 89.80
+2 th element of a is 21.00
+3 th element of a is 78.00
+```
+
+Getting the length of an array is simple call to `len()` function. 
+
+Multi dimensional arrays
+----
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func printarray(a [3][2]string) {
+	for _, v1 := range a {
+		for _, v2 := range v1 {
+			fmt.Printf("%s ", v2)
+		}
+		fmt.Printf("\n")
+	}
+}
+
+func main() {
+	a := [3][2]string{
+		{"lion", "tiger"},
+		{"cat", "dog"},
+		{"pigeon", "peacock"}, //this comma is necessary. The compiler will complain if you omit this comma
+	}
+	printarray(a)
+	var b [3][2]string
+	b[0][0] = "apple"
+	b[0][1] = "samsung"
+	b[1][0] = "microsoft"
+	b[1][1] = "google"
+	b[2][0] = "AT&T"
+	b[2][1] = "T-Mobile"
+	fmt.Printf("\n")
+	printarray(b)
+}
+```
+
+```
+lion tiger 
+cat dog 
+pigeon peacock 
+
+apple samsung 
+microsoft google 
+AT&T T-Mobile 
+```
