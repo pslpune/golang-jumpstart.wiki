@@ -73,19 +73,19 @@ package main
 import "fmt"
 
 func main() {
-	a := [...]string{"USA", "China", "India", "Germany", "France"}
+	a := [...]string{"Pune", "Bangalore", "Mysore", "Delhi", "Mumbai"}
 	b := a // a copy of a is assigned to b
-	b[0] = "Singapore"
+	b[0] = "Chandigarh"
 	fmt.Println("a is ", a)
 	fmt.Println("b is ", b)	
 }
 ```
 
 ```
-a is [USA China India Germany France]
-b is [Singapore China India Germany France]
+a is [Pune Bangalore Mysore Delhi Mumbai]
+b is [Chandigarh Bangalore Mysore Delhi Mumbai]
 ```
-As you can notice above, when `b` is assigned the value and then changed the first item in the array. Had this been a reference type assignment it woudl have changed the `USA` value to `Singapore` already. Below this you can notice arrays are passed by value as function parameters.
+As you can notice above, when `b` is assigned the value and then changed the first item in the array. Had this been a reference type assignment it woudl have changed the `Pune` value to `Chandigarh` already. Below this you can notice arrays are passed by value as function parameters.
 
 ```go 
 package main
