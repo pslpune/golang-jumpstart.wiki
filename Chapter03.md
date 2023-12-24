@@ -206,3 +206,9 @@ apple samsung
 microsoft google 
 AT&T T-Mobile 
 ```
+
+
+References
+----
+
+- [Arrays, slices, gobot tuitorial](https://golangbot.com/arrays-and-slices/)
