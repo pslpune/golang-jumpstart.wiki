@@ -348,6 +348,32 @@ func main() {
 }
 ```
 
+Memory optimization
+----
+
+A case when we have sliced a section of a __large array__, even though you might be working with only the slice, since the slice is referencing the array, the large array continues to be in memory. __Is not garbage collected__ One way to get around the problem is to make a copy of the slice so that the original slice and the underlying array are garbage collected.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func countries() []string { 
+    countries := []string{"USA", "Singapore", "Germany", "India", "Australia"}
+	neededCountries := countries[:len(countries)-2]
+	countriesCpy := make([]string, len(neededCountries))
+	copy(countriesCpy, neededCountries) //copies neededCountries to countriesCpy
+	return countriesCpy
+}
+func main() {
+	countriesNeeded := countries()
+	fmt.Println(countriesNeeded)
+}
+```
+
+
 References
 ----
 
