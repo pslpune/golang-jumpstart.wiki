@@ -272,9 +272,9 @@ import (
 )
 
 func main() {
-	fruitarray := [...]string{"apple", "orange", "grape", "mango", "water melon", "pine apple", "chikoo"}
-	fruitslice := fruitarray[1:3]
-	fmt.Printf("length of slice %d capacity %d", len(fruitslice), cap(fruitslice)) //length of fruitslice is 2 and capacity is 6
+    fruitarray := [...]string{"apple", "orange", "grape", "mango", "water melon", "pine apple", "chikoo"}
+    fruitslice := fruitarray[1:3]
+    fmt.Printf("length of slice %d capacity %d", len(fruitslice), cap(fruitslice)) //length of fruitslice is 2 and capacity is 6
     // any reslicing to the capacity of slice is legal, beyond that it would mean we have an runtime error 
     fruistlice[:cap(fruitslice)]
 }
@@ -286,6 +286,67 @@ func main() {
 Appending to the slice
 ----
 
+We already know the underlying array of the slices are of fixed length, but slices can grow and even shrink. When you append any more elements to a slice that has reached its capacity, the underlying array is copied into a new array of double size, reference of this array is then given to the slice.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	cars := []string{"Ferrari", "Honda", "Ford"}
+	fmt.Println("cars:", cars, "has old length", len(cars), "and capacity", cap(cars)) //capacity of cars is 3
+	cars = append(cars, "Toyota")
+	fmt.Println("cars:", cars, "has new length", len(cars), "and capacity", cap(cars)) //capacity of cars is doubled to 6
+}
+```
+
+```
+cars: [Ferrari Honda Ford] has old length 3 and capacity 3
+cars: [Ferrari Honda Ford Toyota] has new length 4 and capacity 6
+```
+Here comes the interesting part : `nil` slices still have a capacity and length. `len =0 cap=0`. Hence when we append to a nil slice it tolerates this and adds new elements to the slice. This is counter intuitive since adding a new elements to nil should have lead to an runtime error.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	var names []string //zero value of a slice is nil
+	if names == nil {
+		fmt.Println("slice is nil going to append")
+		names = append(names, "John", "Sebastian", "Vinay")
+		fmt.Println("names contents:",names)
+	}
+}
+```
+
+```
+slice is nil going to append
+names contents: [John Sebastian Vinay]
+```
+
+Its also possible to append one slice to another, since `append()` uses the variadic parameter approach.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	veggies := []string{"potatoes","tomatoes","brinjal"}
+	fruits := []string{"oranges","apples"}
+	food := append(veggies, fruits...)
+	fmt.Println("food:",food)
+}
+```
 
 References
 ----
