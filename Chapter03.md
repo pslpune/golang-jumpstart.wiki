@@ -4,14 +4,13 @@ Now things are getting a bit serious, slices and maps are used quite frequently 
 
 Arrays
 ----
-Arrays is an aggregate of elements of the same type. Go does not allow mixing of types in an array. Plus the Go compiler will always need the size of the array before runtime. Henc `[n]T` denotes an array of size n having elements of type T.
+Arrays is an aggregate of elements of the same type. Go does not allow mixing of types in an array. Plus the Go compiler will always need the size of the array before runtime. Hence `[n]T` denotes an array of size `n` having elements of type `T`.
 
 ```
-[3,4,5,6,7,8] // valid rray 
+[3,4,5,6,7,8] // valid array 
 [bool, "niranjan", 3] // this aggregation is not regarded as array
 
 ```
-
 ```go
 package main
 
@@ -29,8 +28,11 @@ func main() {
 [0 0 0 0]
 ```
 
-Next question - can you change the elements of an array given the index  ?
-YEs! - but please note that the indices for the array starts at 0
+>Next question - can you change the elements of an array given the index  ?
+
+Yes! - but please note that the __indices for the array starts at 0.__ Below we notice how an array can changed of its element value using the indices as well as the short hand declaration is possible. 
+When initilizing notice how the elements are inside the `{}` braces. If the initilization expression has lesser elements than size - the remaining elements would then be initilized to 0 values. On the other side if we initialize with more values it would result in compile error. 
+With the `...` ellipsis we are indicating that arrays like need the compiler to refer to the elements in the initilization expression to know the size. The size of the array is part of the type declaration and there has to be a way for the compiler to determine it. - explicitly / implicitly
 
 ```go
 package main
@@ -38,52 +40,27 @@ package main
 import (
 	"fmt"
 )
-
-
 func main() {
 	var a [4]int 
-	a[0] = 12 
-	a[1] = 78
-	a[2] = 50
+	a[0] = 10 
+	a[1] = 20
+	a[2] = 30
     // we do not modify the 4th element of thearray to demonstrate there isnt something called undefined in arrays.
     // All the elements if not exclusively assigned would still have the zero value.
 	fmt.Println(a)
+
+    a = [3]int{538, 0152, 6} // short hand declaration to create array
+	
+
+    a := [...]int{28, 3, 82}
+    fmt.Println(a)
 }
 ```
-
 ```
-[12 78 50 0]
+[10 20 30 0]
+[538 0152 6]
+[28 3 82]
 ```
-
-Creation of arrays with shortt hand declaration is also possible.
-
-```go
-package main 
-
-import (
-	"fmt"
-)
-
-func main() {
-	a := [3]int{12, 78, 50} // short hand declaration to create array
-	fmt.Println(a)
-}
-```
-When initilizing notice how the elements are inside the `{}` braces. If the initilization expression has lesser elements than size - the remaining elements would then be initilized to 0 values. On the other side if we initialize with more values it would result in compile error.
-
-```go
-package main
-
-import (
-	"fmt"
-)
-
-func main() {
-	a := [...]int{12, 78, 50} // ... makes the compiler determine the length
-	fmt.Println(a)
-}
-```
-With the `...` ellipsis we are indicating that arrays like need the compiler to refer to the elements in the initilization expression to know the size. The size of the array is part of the type declaration and there has to be a way for the compiler to determine it. - explicitly / implicitly
 
 Arrays are value types
 ----
