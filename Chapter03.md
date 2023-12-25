@@ -200,18 +200,19 @@ import (
 )
 
 func main() {
-	a := [5]int{76, 77, 78, 79, 80}
-	var b []int = a[1:4] //creates a slice from a[1] to a[3]
+	undrlArray := [5]int{76, 77, 78, 79, 80}
+	var slceExample []int = a[1:4] //creates a slice from a[1] to a[3]
 	fmt.Println(b)
 
-    c := []int{6, 7, 8}
+    alsoASlice := []int{77, 78, 79}
     fmt.Println(c)
 }
 ```
+
 Modifying slices
 ----
 
-As mentioned before slices do not own any data, and any changes to elements of the slices would mean the underlying array has those changes too. Since slices are just references to an underlying array, there can be multiple slices referencing a single array. Changes to any one reference would mean all the refernces get the changes.
+As mentioned before slices __do not own any data__, and any changes to elements of the slices would mean the __underlying array has those changes too.__ Since slices are just references to an underlying array, there can be multiple slices referencing a single array. Changes to any one reference would mean all the refernces get the changes.
 
 ```go
 package main
@@ -221,13 +222,13 @@ import (
 )
 
 func main() {  
-    darr := [...]int{57, 89, 90, 82, 100, 78, 67, 69, 59}
-    dslice := darr[2:5]
-    fmt.Println("array before",darr)
-    for i := range dslice {
-        dslice[i]++
+    anArray := [...]int{57, 89, 90, 82, 100, 78, 67, 69, 59}
+    aSlice := anArray[2:5]
+    fmt.Println("array before",aSlice)
+    for i := range aSlice {
+        aSlice[i]++
     }
-    fmt.Println("array after",darr) 
+    fmt.Println("array after",anArray) 
 }
 ```
 ```
@@ -243,20 +244,20 @@ import (
 )
 
 func main() {
-	numa := [3]int{78, 79 ,80}
-	nums1 := numa[:] //creates a slice which contains all elements of the array
-	nums2 := numa[:]
-	fmt.Println("array before change 1",numa)
-	nums1[0] = 100
-	fmt.Println("array after modification to slice nums1", numa)
-	nums2[1] = 101
-	fmt.Println("array after modification to slice nums2", numa)
+	numArr := [3]int{78, 79 ,80}
+	nums1 := numArr[:] //creates a slice which contains all elements of the array
+	nums2 := numArr[:]
+	fmt.Println("array before change 1",numArr)
+	nums1[0] = 420
+	fmt.Println("array after modification to slice nums1", numArr)
+	nums2[1] = 200
+	fmt.Println("array after modification to slice nums2", numArr)
 }
 ```
 ```
 array before change 1 [78 79 80]
-array after modification to slice nums1 [100 79 80]
-array after modification to slice nums2 [100 101 80]
+array after modification to slice nums1 [420 79 80]
+array after modification to slice nums2 [420 200 80]
 ```
 
 Length & Capacity of a slice
@@ -296,18 +297,18 @@ import (
 )
 
 func main() {
-	cars := []string{"Ferrari", "Honda", "Ford"}
-	fmt.Println("cars:", cars, "has old length", len(cars), "and capacity", cap(cars)) //capacity of cars is 3
-	cars = append(cars, "Toyota")
-	fmt.Println("cars:", cars, "has new length", len(cars), "and capacity", cap(cars)) //capacity of cars is doubled to 6
+	tzs := []string{"America/Tegucigalpa", "Africa/Cairo", "Europe/Prague", "Asia/Jakarta", "Asia/Manila"}
+	fmt.Println("timezones:", tzs, "has old length", len(tzs), "and capacity", cap(tzs)) 
+	tzs = append(tzs, "Africa/Johannesburg")
+	fmt.Println("timezones:", tzs, "has new length", len(tzs), "and capacity", cap(tzs)) 
 }
 ```
 
 ```
-cars: [Ferrari Honda Ford] has old length 3 and capacity 3
-cars: [Ferrari Honda Ford Toyota] has new length 4 and capacity 6
+tzs: [America/Tegucigalpa, Africa/Cairo, Europe/Prague, Asia/Jakarta, Asia/Manila] has old length 3 and capacity 3
+tzs: [America/Tegucigalpa, Africa/Cairo, Europe/Prague, Asia/Jakarta, Asia/Manila Africa/Johannesburg] has new length 4 and capacity 6
 ```
-Here comes the interesting part : `nil` slices still have a capacity and length. `len =0 cap=0`. Hence when we append to a nil slice it tolerates this and adds new elements to the slice. This is counter intuitive since adding a new elements to nil should have lead to an runtime error.
+Here comes the interesting part : `nil` slices still have a capacity and length. `len =0 cap=0`. Hence when we append to a nil slice it tolerates this and adds new elements to the slice. This is counter intuitive since adding a new elements to nil SHOULD HAVE lead to an runtime error.
 
 ```go
 package main
@@ -319,16 +320,16 @@ import (
 func main() {
 	var names []string //zero value of a slice is nil
 	if names == nil {
-		fmt.Println("slice is nil going to append")
-		names = append(names, "John", "Sebastian", "Vinay")
-		fmt.Println("names contents:",names)
+		fmt.Println("slice is nil going to be appended")
+		names = append(names, "salabastar0@bluehost.com", "pgrassot2@angelfire.com", "csouley3@shareasale.com")
+		fmt.Println("email contents:",names)
 	}
 }
 ```
 
 ```
 slice is nil going to append
-names contents: [John Sebastian Vinay]
+names contents: [salabastar0@bluehost.com, pgrassot2@angelfire.com, csouley3@shareasale.com]
 ```
 
 Its also possible to append one slice to another, since `append()` uses the variadic parameter approach.
@@ -341,10 +342,10 @@ import (
 )
 
 func main() {
-	veggies := []string{"potatoes","tomatoes","brinjal"}
-	fruits := []string{"oranges","apples"}
-	food := append(veggies, fruits...)
-	fmt.Println("food:",food)
+	domains := []string{"bigcartel.com","trellian.com","github.io"}
+	moreDomains := []string{"usa.gov","mlb.com"}
+	domains := append(domains, moreDomains...)
+	fmt.Println("all domains:",domains)
 }
 ```
 
