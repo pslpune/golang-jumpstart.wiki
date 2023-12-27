@@ -476,6 +476,66 @@ Salary of jamie is 15000
 Salary of niranjan is 0
 ```
 
+Checking for key existence
+----
+
+Maps can be quried for existence of keys and such is a simple operation. When using the `map[key]` operator you can opt to take 2 return values and the last one is boolean indicator for key existence.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	salaried := map[string]int{
+		"sumit": 12000,
+		"prathamesh": 15000,
+	}
+	newEmp := "niranjan"
+	value, ok := salaried[newEmp]
+	if ok == true {
+		fmt.Println("Salary of", newEmp, "is", value)
+		return
+	}
+	fmt.Println(newEmp, "not found")
+}
+```
+Iterating over the map using range
+----
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	foodApps := map[string]int{
+		"swiggy": 30,
+		"zomato": 28,
+		"uber":  31,
+		"box8":  27,
+	}
+	fmt.Println("Margins for various food apps..")
+	for key, value := range foodApps {
+		fmt.Printf("foodApps[%s] = %d\n", key, value)
+	}
+
+}
+```
+
+```
+Margins for various food apps..
+foodApps[swiggy] = 30
+foodApps[zomato] = 28
+foodApps[uber] = 31
+foodApps[box8] = 27
+```
+
+
 References
 ----
 
