@@ -597,7 +597,8 @@ Employee salary changed map[jamie:15000 mike:18000 steve:12000]
 Maps and equality
 ----
 
-Maps cannot be compared using the `==` operator, the only usage is that of comparing to see if the map is `nil`
+Maps cannot be compared using the `==` operator, the only usage is that of comparing to see if the map is `nil`.
+If you still want to deep compare the maps you can use the for loop and compare all the individual elements. 
 
 ```go
 package main
