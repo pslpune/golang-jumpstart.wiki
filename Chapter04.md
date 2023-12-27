@@ -25,6 +25,7 @@ address of b is 0x1040a124
 
 Zero value of the pointer
 ----
+Zero value of a pointer is `nil` it denotes it hasnt got any address of a variable. Nil pointers cannot be redirected or queried for their values. They can only be compared to the `nil` value.
 
 ```go
 package main

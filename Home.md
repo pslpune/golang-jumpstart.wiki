@@ -12,7 +12,7 @@ The course is followed by an assessment - where all the candidates would have to
 | Program structure | Names, declaration, variables, assignments, types, packages, scopes| [Chapter-01](https://github.com/pslpune/golang-jumpstart/wiki/Chapter01)
 | Basic data types | Integers, Floats, bool, strings, constants | [Chapter-02](https://github.com/pslpune/golang-jumpstart/wiki/Chapter02)
 | Composite types | Arrays, slices, maps |[Chapter-03](https://github.com/pslpune/golang-jumpstart/wiki/Chapter03)
-| Composite types ctd.. | pointers, structs |
+| Composite types ctd.. | pointers, structs |[Chapter-04](https://github.com/pslpune/golang-jumpstart/wiki/Chapter04)
 | Functions | Declarations, recursions, multiple return values, errors, function values, anonymous functions, variadic functions, defer, panic & recover |
 | Methods | declarations, pointer receivers, struct embedding, values & expressions, encapsulation | 
 | Interfaces | concept, interface types, interface satisfaction, type assertioons, type switches, Miscelleneous advice |
