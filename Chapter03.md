@@ -374,8 +374,78 @@ func main() {
 }
 ```
 
+Maps
+-----
+
+Maps is a built in type in Go, that uses key-value pairs to store data. Analogous to dictionaries in Python. While arrays identify the elements within it using the numerical index, maps can use custom data type `keys` to pick on elements. As you can imagine that can save you a `for loop` and instead can let you access the elements directly using the keys.
+
+Here is how you can create a map. 
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	cityScore := make(map[string]int)
+    cityScore["pune"] = 9
+    cityScore["mumbai"] = 9
+    cityScore["mysore"] = 5
+    cityScore["bangalore"] = 2
+    cityScore["delhi"] = 0
+	fmt.Println(cityScore)
+
+    // with the short hand declaration
+
+    cityScore := map[string]int {
+        "pune" :9,
+        "mumbai" :9,
+        "mysore" :9,
+        "bangalore" :9,
+        "delhi" :9,
+    }
+}
+```
+
+Adding items to the map 
+----
+
+In the `[]` notation one can specify the key and the value then can be just an assignment.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	employeeYoe := make(map[string]int)
+	employeeYoe["niranjan"] = 16
+	employeeYoe["rupesh"] = 16
+	employeeYoe["niharika"] = 16
+	employeeYoe["prathamesh"] = 16
+	fmt.Println("employeeSalary map contents:", employeeYoe)
+}
+```
+Zero value of the map
+----
+
+Zero value of any map is `nil` & adding any element to the map results in a runtime panic. This is in contrast with array as `append` function counter-intuitively addeed a new element despite not being initialized. 
+
+```go
+package main
+
+func main() {
+	var employeeSalary map[string]int
+	employeeSalary["steve"] = 12000
+}
+```
 
 References
 ----
 
 - [Arrays, slices, gobot tuitorial](https://golangbot.com/arrays-and-slices/)
+- [Maps in Go, Go bot tuitorial](https://golangbot.com/maps/)
