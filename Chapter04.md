@@ -23,7 +23,7 @@ Type of a is *int
 address of b is 0x1040a124
 ```
 
-Zero value of the pointer
+Zero value of the pointer, new pointer
 ----
 Zero value of a pointer is `nil` it denotes it hasnt got any address of a variable. Nil pointers cannot be redirected or queried for their values. They can only be compared to the `nil` value.
 
@@ -42,5 +42,36 @@ func main() {
 		b = &a
 		fmt.Println("b after initialization is", b)
 	}
+    
 }
 ```
+```
+b is <nil>
+b after initialisation is 0x1040a124
+```
+
+Its possible to create a pointer using the `new` function. Go creates a pointer to the specified type, and assigns a zero value of the type.
+
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	size := new(int)
+	fmt.Printf("Size value is %d, type is %T, address is %v\n", *size, size, size)
+	*size = 85
+	fmt.Println("New size value is", *size)
+}
+```
+
+```
+Size value is 0, type is *int, address is 0x414020
+New size value is 85
+```
+
+De-referencing a pointer
+----
