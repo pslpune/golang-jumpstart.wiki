@@ -526,7 +526,6 @@ func main() {
 
 }
 ```
-
 ```
 Margins for various food apps..
 foodApps[swiggy] = 30
@@ -535,6 +534,87 @@ foodApps[uber] = 31
 foodApps[box8] = 27
 ```
 
+Deleting items & length of maps
+----
+
+A simple call to the delete function can do the deletion. Ofcourse the key in this case is important
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	employeeSalary := map[string]int{
+		"steve": 12000,
+		"jamie": 15000,		
+        "mike": 9000,
+	}
+	fmt.Println("map before deletion", employeeSalary)
+	delete(employeeSalary, "steve")
+	fmt.Println("map after deletion", employeeSalary)
+    fmt.Println("length is", len(employeeSalary))
+}
+```
+```
+map before deletion map[steve:12000 jamie:15000 mike:9000]
+map after deletion map[mike:9000 jamie:15000]
+length is 2
+```
+
+Maps are reference types 
+----
+
+Similar to slices, maps are reference types. When a map is assigned to a new variable, they both point to the same internal data structure. Hence changes made in one will reflect in the other.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	employeeSalary := map[string]int{
+		"steve": 12000,
+		"jamie": 15000,		
+		"mike": 9000,
+	}
+	fmt.Println("Original employee salary", employeeSalary)
+	modified := employeeSalary
+	modified["mike"] = 18000
+	fmt.Println("Employee salary changed", employeeSalary)
+
+}
+```
+```
+Original employee salary map[jamie:15000 mike:9000 steve:12000]
+Employee salary changed map[jamie:15000 mike:18000 steve:12000]
+```
+
+Maps and equality
+----
+
+Maps cannot be compared using the `==` operator, the only usage is that of comparing to see if the map is `nil`
+
+```go
+package main
+
+func main() {  
+    map1 := map[string]int{
+        "one": 1,
+        "two": 2,
+    }
+    map2 := map1
+    if map1 == map2 {
+    }
+}
+```
+```
+invalid operation: map1 == map2 (map can only be compared to nil)
+```
 
 References
 ----
