@@ -444,6 +444,38 @@ func main() {
 }
 ```
 
+Retreiving values by keys 
+----
+A simple `map[key]` notation can get you the value as desired. If the key does not exists, map would emit the "zero value" of the value. Like you can notice in below example, map["niranjan"] does not exists, hence salary value would be `0`
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	employeeSalary := map[string]int{
+		"steve": 12000,
+		"jamie": 15000,
+        "mike": 9000,
+	}
+	employee := "jamie"
+    salary := employeeSalary[employee]
+	fmt.Println("Salary of", employee, "is", salary)
+
+    employee = "niranjan"
+    salary := employeeSalary[employee]
+	fmt.Println("Salary of", employee, "is", salary)
+}
+```
+
+```
+Salary of jamie is 15000
+Salary of niranjan is 0
+```
+
 References
 ----
 
