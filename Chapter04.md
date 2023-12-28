@@ -127,6 +127,45 @@ Use slices instead of array pointers
 
 When you want to make changes to items in an array its possible to send a pointer of an array to the function and get it modified. But that is not the idiomatic way of doing things in Go, use slices instead to achive the same.
 
+```go
+package main
+
+import (  
+    "fmt"
+)
+
+func modifySlc(slc []int) {
+    slc[0] = 90
+}
+
+func modify(arr *[3]int) {
+	(*arr)[0] = 90
+    // or its also equivalent to saying 
+    // arr[0] = 90
+}
+
+func main() {  
+    a := [3]int{89, 90, 91}
+    modify(&a)
+    fmt.Println(a)
+
+    //  now using slices 
+    modifySlc(a[:])
+    fmt.Println(a)
+}
+```
+
 
 No pointer arithmetic in Go
 -----
+
+```go
+package main
+
+func main() {
+	b := [...]int{109, 110, 111}
+	p := &b
+	p++
+}
+```
+Go does not support pointer arithmetic which is present in other languages like C and C++.
