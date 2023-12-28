@@ -1,7 +1,8 @@
-Pointers in Go work a bit different from the pointers in C, C++. This chapter gives a breezy walkthru on what is in stores. A pointer stores the address of another variable. In that its a level of redirection from one variable to another. 
+Pointers in Go work a bit different from the pointers in C, C++. This chapter gives a breezy walkthru on what is in stores. A pointer stores the address of another variable. In that its a level of redirection from one variable to another. It would be vital to understand how pointers work before we study structs and interfaces.
 
 Declaring pointers
 ----
+Just like any other declaration but with `*` before the data type indicates to the compiler that we wouldnt want a variable but a pointer to a variable.
 
 ```go
 package main
@@ -11,10 +12,11 @@ import (
 )
 
 func main() {
-	b := 255
-	var a *int = &b
-    fmt.Printf("Type of a is %T\n", a)
-	fmt.Println("address of b is", a)
+	someRnd := 255
+	var ptrToRnd *int = &someRnd
+    fmt.Printf("Type of ptr is %T\n", ptrToRnd)
+    // if we instead of dereferencing the pointer, just spit out the value of the pointer it'd only an address to another variable.
+	fmt.Println("address that it points to is", ptrToRnd)
 }
 ```
 
@@ -25,7 +27,7 @@ address of b is 0x1040a124
 
 Zero value of the pointer, new pointer
 ----
-Zero value of a pointer is `nil` it denotes it hasnt got any address of a variable. Nil pointers cannot be redirected or queried for their values. They can only be compared to the `nil` value.
+Zero value of a pointer is `nil` it denotes it hasn't got any address of a variable. Nil pointers cannot be redirected or queried for their values. They can only be compared to the `nil` value.
 
 ```go
 package main
@@ -35,14 +37,13 @@ import (
 )
 
 func main() {
-	a := 25
+	notNilPtr  := 25
 	var b *int
 	if b == nil {
 		fmt.Println("b is", b)
-		b = &a
+		b = &notNilPtr
 		fmt.Println("b after initialization is", b)
 	}
-    
 }
 ```
 ```
@@ -50,8 +51,7 @@ b is <nil>
 b after initialisation is 0x1040a124
 ```
 
-Its possible to create a pointer using the `new` function. Go creates a pointer to the specified type, and assigns a zero value of the type.
-
+Its possible to create a pointer using the `new` function. Go creates a pointer to the specified type, and assigns a zero value of the type that it points to. Its intuitive to think `new` function would create a `nil` pointer of the type, but contrary to that it does create a pointer and assigns zero value of the datatype it points to.
 
 ```go
 package main
@@ -95,7 +95,8 @@ func main() {
 Passing a pointer to & from a function 
 -----
 
-It is perfectly legal for a function to return a pointer of a local variable. The Go compiler is intelligent enough and it will allocate this variable on the heap.The behaviour of this code is undefined in programming languages such as C and C++ as the variable i goes out of scope once the function hello returns. But in the case of Go, the compiler does an escape analysis and allocates i on the heap as the address escapes the local scope. Hence this program will work and it will print,
+It is perfectly legal for a function to return a pointer of a local variable. The Go compiler is intelligent enough and it will allocate this variable on the heap.The behaviour of this code is undefined in programming languages such as C and C++ as the variable `i` goes out of scope once the function hello returns. But in the case of Go, the compiler does an escape analysis and allocates i on the heap as the address escapes the local scope. Hence this program will work and it will print:
+
 ```go
 package main
 
@@ -158,6 +159,7 @@ func main() {
 
 No pointer arithmetic in Go
 -----
+Following code does not compile and would result in a compilation error.
 
 ```go
 package main
