@@ -126,7 +126,7 @@ func main() {
 Use slices instead of array pointers 
 ----
 
-When you want to make changes to items in an array its possible to send a pointer of an array to the function and get it modified. But that is not the idiomatic way of doing things in Go, use slices instead to achive the same.
+When you want to make changes to items in an array its possible to send a pointer of an array to the function and get it modified. __But that is not the idiomatic way of doing things in Go, use slices instead to achive the same.__
 
 ```go
 package main
