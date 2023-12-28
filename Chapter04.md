@@ -75,3 +75,58 @@ New size value is 85
 
 De-referencing a pointer
 ----
+
+Dereferencing a pointer means accessing the value of the variable to which the pointer points. *a is the syntax to deference a.
+
+```go
+package main
+import (  
+    "fmt"
+)
+
+func main() {  
+    b := 255
+    a := &b
+    fmt.Println("address of b is", a)
+    fmt.Println("value of b is", *a)
+}
+```
+
+Passing a pointer to & from a function 
+-----
+
+It is perfectly legal for a function to return a pointer of a local variable. The Go compiler is intelligent enough and it will allocate this variable on the heap.The behaviour of this code is undefined in programming languages such as C and C++ as the variable i goes out of scope once the function hello returns. But in the case of Go, the compiler does an escape analysis and allocates i on the heap as the address escapes the local scope. Hence this program will work and it will print,
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func change(val *int) {
+	*val = 55
+}
+func hello() *int {
+	i := 5
+	return &i
+}
+func main() {
+	a := 58
+	fmt.Println("value of a before function call is",a)
+	b := &a
+	change(b)
+	fmt.Println("value of a after function call is", a)
+
+    d := hello()
+	fmt.Println("Value of d", *d)
+}
+```
+
+Use slices instead of array pointers 
+----
+
+When you want to make changes to items in an array its possible to send a pointer of an array to the function and get it modified. But that is not the idiomatic way of doing things in Go, use slices instead to achive the same.
+
+
+No pointer arithmetic in Go
+-----
