@@ -341,8 +341,11 @@ func main() {
 }
 ```
 
-Nested fields
+Nested fields (Aggregation)
 ----
+
+Fields of a struct inturn can be structs themselves. This is very much like aggregation. See how the fields of the cascaded struct are accessed. 
+
 
 ```go
 package main
@@ -378,3 +381,49 @@ func main() {
 	fmt.Println("State:", p.address.state)
 }
 ```
+
+Promoted fields (Derivation)
+----
+
+If the cascaded reference field is anonymous it results into an effect thats similar to derivation. When instanced the cascaded fields can be directly accessed on the derived struct instance just like as if they were its own.
+
+```go
+package main
+
+import(
+    "fmt"
+)
+
+
+type Sensor struct{
+    isAnalog bool
+    opVolts float32 
+    opAmp float32 
+}
+
+type DHT11 struct {
+    Sensor 
+    Humidity float32
+    Temp float32
+}
+
+func main(){
+    dht := DHT11{
+        Sensor: Sensor{
+            isAnalog : true
+            opVolts : 5.0
+            opAmp: 0.6
+        }
+        Humidity: 0.0
+        Temp: 25.5
+    }
+
+    fmt.Println("DHT11 is an analog sensor: %t", dht.isAnalog)
+}
+```
+
+
+References
+----
+
+- [Structs in Go, gobot tuitorials](https://golangbot.com/structs/)
