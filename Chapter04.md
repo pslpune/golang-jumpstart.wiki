@@ -171,3 +171,210 @@ func main() {
 }
 ```
 Go does not support pointer arithmetic which is present in other languages like C and C++.
+
+Structs
+----
+
+User defined type with collection of fields is what a `struct` is. Varaibles when clubbed together behind a logical boundary, set them apart as independent unit.
+
+```go
+type Employee struct {
+	firstName string
+	lastName  string
+	age       int
+}
+```
+For instance, an employee has a firstName, lastName and age. It makes sense to group these three properties into a single struct named Employee.
+Using this name `Employee` new instances of this type can be created. 
+
+Creating instances
+----
+
+Either by named field, or by sequence of the fields as they appear in the declaration, structs can be initialized like below. The later approach is discouraged since adding fields in the already existing sequence of fields can lead to compile errors.
+Please also note, you cannot have a combination of both approaches.
+
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+type Employee struct {
+	firstName string
+	lastName  string
+	age       int
+	salary    int
+}
+
+func main() {
+
+	//creating struct specifying field names
+	emp1 := Employee{
+		firstName: "John",
+		age:       25,
+		salary:    1200,
+		lastName:  "Doe",
+	}
+
+	//creating struct without specifying field names
+	emp2 := Employee{"Thomas", "Paul", 29, 800}
+
+	fmt.Println("Employee 1", emp1)
+	fmt.Println("Employee 2", emp2)
+}
+```
+
+Anonymous structs
+----
+It is possible to declare structs without creating a new data type. These types of structs are called anonymous structs.
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	sensor := struct {
+		id string
+        label string
+        calibration bool
+        isAnalog bool
+        opVolts float32 
+        maxAmp float32 
+	}{
+        id :"01HJSC2SAR7AK0C1KGPH0HRM43",
+        label :"Pfeffer Inc",
+        calibration: true,
+        isAnalog: false, 
+        opVolts: float32(5.0),
+        maxAmp: float32(0.6),
+	}
+
+	fmt.Println("Sensor details", sensor)
+}
+```
+
+Zero value of structs
+----
+
+When a struct is defined and it is not explicitly initialized with any value, the fields of the struct are assigned their zero values by default. While accessing the fields of a struct instance is as simple as using the `.` operator
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+type Employee struct {
+	firstName string
+	lastName  string
+	age       int
+	salary    int
+}
+
+func main() {
+	var emp4 Employee //zero valued struct
+	fmt.Println("First Name:", emp4.firstName)
+	fmt.Println("Last Name:", emp4.lastName)
+	fmt.Println("Age:", emp4.age)
+	fmt.Println("Salary:", emp4.salary)
+
+    emp5 := Employee{
+		firstName: "John",
+		lastName:  "Paul",
+	}
+	fmt.Println("First Name:", emp5.firstName)
+	fmt.Println("Last Name:", emp5.lastName)
+	fmt.Println("Age:", emp5.age)
+	fmt.Println("Salary:", emp5.salary)
+}
+```
+
+```
+First Name: 
+Last Name: 
+Age: 0
+Salary: 0
+
+First Name: John
+Last Name: Paul
+Age: 0
+Salary: 0
+```
+
+Pointers to a struct
+----
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+type Employee struct {
+	firstName string
+	lastName  string
+	age       int
+	salary    int
+}
+
+func main() {
+	emp8 := &Employee{
+		firstName: "Sam",
+		lastName:  "Anderson",
+		age:       55,
+		salary:    6000,
+	}
+	fmt.Println("First Name:", (*emp8).firstName)
+	fmt.Println("Age:", (*emp8).age)
+
+    // Only in golang can you also do this
+    // instead of de referencing explicitly you can directly use the dot operator on the pointers
+    fmt.Println("First Name:", emp8.firstName)
+	fmt.Println("Age:", emp8.age)
+}
+```
+
+Nested fields
+----
+
+```go
+package main
+
+import (
+	"fmt"
+)
+
+type Address struct {
+	city  string
+	state string
+}
+
+type Person struct {
+	name    string
+	age     int
+	address Address
+}
+
+func main() {
+	p := Person{
+		name: "Naveen",
+		age:  50,
+		address: Address{
+			city:  "Chicago",
+			state: "Illinois",
+		},
+	}
+
+	fmt.Println("Name:", p.name)
+	fmt.Println("Age:", p.age)
+	fmt.Println("City:", p.address.city)
+	fmt.Println("State:", p.address.state)
+}
+```
