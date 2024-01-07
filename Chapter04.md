@@ -382,10 +382,10 @@ func main() {
 }
 ```
 
-Promoted fields (Derivation)
+Promoted fields
 ----
+Though its tempting to call it as inheritance / derivition __Its NOT!__. And it shall be clear in a minute why so. Its an __anonynous field__ and such that it does not estalish any relation between the structs
 
-If the cascaded reference field is anonymous it results into an effect thats similar to derivation. When instanced the cascaded fields can be directly accessed on the derived struct instance just like as if they were its own.
 
 ```go
 package main
@@ -422,6 +422,43 @@ func main(){
 }
 ```
 
+```go
+
+type Sensor struct{
+    isAnalog bool
+    opVolts float32 
+    opAmp float32 
+}
+type Device struct{
+	OpSys string 
+}
+type DHT11 struct {
+    Sensor
+	Device // this is legal and the compiler does not flag this !
+
+    Humidity float32
+    Temp float32
+}
+
+```
+Lets assume, Go does allow struct inheritance - and that above `DHT11` does indeed derive from Sensor and Device
+The fact that the compiler did not flag this could mean only 2 things. 
+
+- Go allows multi-parent inheritance 
+- This is not inheritance at all
+
+Here in another example things become quite clear - `Go does not support inheritance`
+
+```go
+func Calibrate(typeOfSensor string)(*Sensor, error){
+	if typeOfSensor == "DHT11" {
+		return &DHT11{} // compiler will flag this 
+	}
+}
+```
+In the above example return type expected is `*Sensor` while if it were inheritance passing `&DHT11` shouldnt have been flagged. _Base class pointers can point  to child class objects_
+
+> What is seemingly inheritance is not, its just a field and nothing more. Just an anonymous field and hence there is more of an aggregation relation between the structs and nothing more.
 
 References
 ----
