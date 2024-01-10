@@ -423,7 +423,6 @@ func main(){
 ```
 
 ```go
-
 type Sensor struct{
     isAnalog bool
     opVolts float32 
@@ -456,7 +455,7 @@ func Calibrate(typeOfSensor string)(*Sensor, error){
 	}
 }
 ```
-In the above example return type expected is `*Sensor` while if it were inheritance passing `&DHT11` shouldnt have been flagged. _Base class pointers can point  to child class objects_
+In the above example return type expected is `*Sensor` while if it were inheritance passing `&DHT11` shouldn't have been flagged. _Base class pointers can point  to child class objects_
 
 > What is seemingly inheritance is not, its just a field and nothing more. Just an anonymous field and hence there is more of an aggregation relation between the structs and nothing more.
 
